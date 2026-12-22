@@ -1,0 +1,3 @@
+# Keep local editor and operating-system metadata out of deployment bundles
+.DS_Store
+Thumbs.db
