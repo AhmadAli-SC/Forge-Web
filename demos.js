@@ -4,7 +4,7 @@ document.querySelectorAll("[data-demo-form]").forEach((form) => {
     event.preventDefault();
     const status = form.querySelector(".demo-form-status");
     if (!form.reportValidity()) return;
-    if (status) status.textContent = "Concept demo: nothing was sent.";
+    if (status) status.textContent = "Demo only: nothing was sent";
     form.reset();
   });
 });

@@ -1,2 +1,199 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Forge Digital Studio concept demo: Sunrise Corner Diner — fictional Columbus diner concept demo."><title>Sunrise Corner Diner | Forge Digital Studio Concept Demo</title><link rel="stylesheet" href="../styles.css"><script defer src="../config.js"></script><script defer src="../demos.js"></script><meta property="og:url" content="https://forge-digital.studio/demos/sunrise-corner.html"></head><body class="demo-page diner-demo"><div class="demo-ribbon"><a href="https://forge-digital.studio/#demos">← Back to Forge Digital Studio</a>Concept demo by Forge Digital Studio</div><div class="demo-site"><header class="demo-header"><a class="demo-logo" href="#home">☀ Sunrise Corner <small>DINER · COLUMBUS, OHIO</small></a><nav class="demo-nav"><a href="#menu">Menu</a><a href="#visit">Hours</a><a class="demo-button" href="tel:+15555550103">Call the diner</a></nav></header><main><section id="home" class="demo-hero"><div class="demo-hero-copy"><span class="demo-kicker">A GOOD MORNING STARTS HERE</span><h1>Pull up a chair.<br><em>Stay a little.</em></h1><p>Hot coffee, familiar favorites and a friendly hello from your neighborhood corner diner.</p><div class="demo-hero-actions"><a class="demo-button" href="#menu">Breakfast &amp; lunch</a><a class="demo-button demo-outline" href="#visit">Plan your visit</a></div></div><div class="demo-visual" aria-hidden="true">☕</div></section><section id="menu" class="demo-section"><div class="demo-section-heading"><span class="demo-kicker">SERVED WITH A SIDE OF FRIENDLY</span><h2>Breakfast &amp; lunch.</h2><p>Simple favorites, made fresh. Sample menu for this concept demo.</p></div><div class="demo-columns"><div class="demo-panel"><h3>Breakfast · 7am–11am</h3><div class="pizza-menu-item"><span><strong>Corner stack</strong><small>Buttermilk pancakes, maple syrup, butter</small></span><b>$12</b></div><div class="pizza-menu-item"><span><strong>Two egg breakfast</strong><small>Eggs, crispy potatoes, toast</small></span><b>$13</b></div><div class="pizza-menu-item"><span><strong>Sunrise scramble</strong><small>Spinach, cheddar, tomato, toast</small></span><b>$14</b></div></div><div class="demo-panel"><h3>Lunch · 11am–3pm</h3><div class="pizza-menu-item"><span><strong>Classic club</strong><small>Turkey, bacon, lettuce, tomato</small></span><b>$15</b></div><div class="pizza-menu-item"><span><strong>Grilled cheese &amp; tomato soup</strong><small>Cheddar, sourdough, house soup</small></span><b>$12</b></div><div class="pizza-menu-item"><span><strong>House garden salad</strong><small>Seasonal greens, lemon dressing</small></span><b>$11</b></div></div></div></section><section class="demo-section" style="background:#F4E4C5"><div class="demo-section-heading"><span class="demo-kicker">A FEW SCENES FROM THE CORNER</span><h2>Good mornings look like this.</h2></div><div class="diner-gallery" aria-label="Illustrative gallery"><div>🥞</div><div>☕</div><div>🍳</div></div></section><section id="visit" class="demo-section"><div class="demo-columns"><div class="demo-panel"><h3>Come on in</h3><p>789 Sample Road, Columbus, OH 43215</p><a class="demo-button" href="https://maps.google.com/?q=789+Sample+Road+Columbus+OH" target="_blank" rel="noopener">Get directions</a></div><div class="demo-panel"><h3>Opening hours</h3><ul class="diner-hours"><li><span>Monday–Friday</span><b>7am–3pm</b></li><li><span>Saturday</span><b>8am–3pm</b></li><li><span>Sunday</span><b>8am–2pm</b></li></ul></div></div><div class="demo-inquiry"><h3>Ask about our menu or a visit</h3><form class="demo-form" data-demo-form><label>Your name<input name="name" required minlength="2" placeholder="Name"></label><label>Email<input name="email" type="email" required placeholder="you@example.com"></label><label>Message<textarea name="message" required minlength="5" rows="3" placeholder="Ask about today's menu or a visit"></textarea></label><button class="demo-button" type="submit">Send a message</button><div class="demo-form-status" role="status" aria-live="polite"></div></form></div></section></main><footer class="demo-footer"><span>Sunrise Corner Diner · Fictional concept business · Columbus, OH</span><a href="tel:+15555550103">Call (555) 555-0103</a></footer></div></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sunrise Corner Diner is a fictional Columbus diner concept by Forge Digital Studio.">
+  <title>Sunrise Corner Diner | Forge Digital Studio Concept Demo</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="sunrise-corner.css">
+  <script defer src="../config.js"></script>
+  <script defer src="../demos.js"></script>
+  <script defer src="sunrise-corner.js"></script>
+  <meta property="og:url" content="https://forge-digital.studio/demos/sunrise-corner.html">
+</head>
+<body class="demo-page sunrise-demo">
+  <div class="demo-ribbon">
+    <a href="https://forge-digital.studio/#demos">Back to Forge Digital Studio</a>
+    <span>Concept demo by Forge Digital Studio</span>
+  </div>
+  <div class="demo-site sunrise-site">
+    <header class="demo-header sunrise-header">
+      <a class="sunrise-logo" href="#home" aria-label="Sunrise Corner Diner home">
+        <span class="sunrise-logo-mark" aria-hidden="true">SC</span>
+        <span>Sunrise Corner<small>DINER · COLUMBUS, OHIO</small></span>
+      </a>
+      <nav class="demo-nav sunrise-nav" aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#gallery">The corner</a>
+        <a href="#visit">Visit</a>
+        <a class="demo-button sunrise-nav-call" href="tel:+15555550103">Call the diner</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="sunrise-hero">
+        <div class="sunrise-hero-copy" data-reveal>
+          <span class="sunrise-eyebrow">YOUR CORNER OF COLUMBUS</span>
+          <h1>Make room for <em>a good morning.</em></h1>
+          <p>Slow down over French toast, stay for lunch, and settle into the easy rhythm of the neighborhood diner.</p>
+          <div class="sunrise-hero-actions">
+            <a class="sunrise-button" href="#menu">Explore the menu <span aria-hidden="true">↓</span></a>
+            <span class="sunrise-status" data-open-status role="status" aria-live="polite">Checking today's hours</span>
+          </div>
+          <p class="sunrise-sample-note">Sample menu and hours for this concept demo.</p>
+        </div>
+        <figure class="sunrise-hero-photo" data-reveal>
+          <img src="public/images/french-toast.webp" alt="French toast topped with bananas and blueberries" width="1547" height="2000" fetchpriority="high">
+          <figcaption>Breakfast worth taking your time for.</figcaption>
+        </figure>
+      </section>
+
+      <section id="menu" class="sunrise-section sunrise-menu">
+        <div class="sunrise-section-heading" data-reveal>
+          <span class="sunrise-eyebrow">FRESH FROM THE GRIDDLE</span>
+          <h2>Pull up a chair.</h2>
+          <p>Comforting favorites from the first cup of coffee through lunch.</p>
+        </div>
+        <div class="sunrise-tabs" role="tablist" aria-label="Choose a menu">
+          <button id="breakfast-tab" class="sunrise-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="breakfast-panel" data-menu-tab="breakfast">Breakfast</button>
+          <button id="lunch-tab" class="sunrise-tab" type="button" role="tab" aria-selected="false" aria-controls="lunch-panel" data-menu-tab="lunch" tabindex="-1">Lunch</button>
+        </div>
+        <div id="breakfast-panel" class="sunrise-menu-panel" role="tabpanel" aria-labelledby="breakfast-tab" data-menu-panel="breakfast">
+          <div class="sunrise-menu-list">
+            <article class="sunrise-dish">
+              <span><strong>Banana-blueberry French toast</strong><small>Golden slices, fresh fruit, warm maple syrup</small></span><b>$14</b>
+            </article>
+            <article class="sunrise-dish">
+              <span><strong>Corner stack</strong><small>Buttermilk pancakes, maple syrup, butter</small></span><b>$12</b>
+            </article>
+            <article class="sunrise-dish">
+              <span><strong>Two egg breakfast</strong><small>Eggs, crispy potatoes, toast</small></span><b>$13</b>
+            </article>
+            <article class="sunrise-dish">
+              <span><strong>Sunrise scramble</strong><small>Spinach, cheddar, tomato, toast</small></span><b>$14</b>
+            </article>
+          </div>
+          <figure class="sunrise-menu-photo">
+            <img src="public/images/french-toast.webp" alt="A plate of French toast with sliced banana and berries" width="1547" height="2000" loading="lazy">
+            <figcaption>Breakfast · served until 11am</figcaption>
+          </figure>
+        </div>
+        <div id="lunch-panel" class="sunrise-menu-panel" role="tabpanel" aria-labelledby="lunch-tab" data-menu-panel="lunch" hidden>
+          <div class="sunrise-menu-list">
+            <article class="sunrise-dish">
+              <span><strong>Classic club</strong><small>Turkey, bacon, lettuce, tomato</small></span><b>$15</b>
+            </article>
+            <article class="sunrise-dish">
+              <span><strong>Grilled cheese &amp; tomato soup</strong><small>Cheddar, sourdough, house soup</small></span><b>$12</b>
+            </article>
+            <article class="sunrise-dish">
+              <span><strong>House garden salad</strong><small>Seasonal greens, lemon dressing</small></span><b>$11</b>
+            </article>
+            <article class="sunrise-dish">
+              <span><strong>Golden diner fries</strong><small>Hot, crisp, and ready for the table</small></span><b>$6</b>
+            </article>
+          </div>
+          <figure class="sunrise-menu-photo">
+            <img src="public/images/fries.webp" alt="Golden fries served in a basket" width="2000" height="1333" loading="lazy">
+            <figcaption>Lunch · served from 11am</figcaption>
+          </figure>
+        </div>
+        <p class="sunrise-menu-disclaimer">Illustrative concept menu; offerings and prices are examples.</p>
+      </section>
+
+      <section id="gallery" class="sunrise-section sunrise-gallery-section">
+        <div class="sunrise-section-heading" data-reveal>
+          <span class="sunrise-eyebrow">A FEW SCENES FROM THE CORNER</span>
+          <h2>Good mornings look like this.</h2>
+          <p>Bright plates, a warm welcome, and room to make yourself at home.</p>
+        </div>
+        <div class="sunrise-gallery">
+          <figure class="sunrise-gallery-card sunrise-gallery-feature" data-reveal>
+            <img src="public/images/diner-interior.webp" alt="Sunlit diner tables surrounded by green plants" width="2000" height="1500" loading="lazy">
+            <figcaption>A seat waiting in the sunshine</figcaption>
+          </figure>
+          <figure class="sunrise-gallery-card" data-reveal>
+            <img src="public/images/fries.webp" alt="A basket of crisp golden fries" width="2000" height="1333" loading="lazy">
+            <figcaption>Something for the table</figcaption>
+          </figure>
+          <figure class="sunrise-gallery-card" data-reveal>
+            <img src="public/images/restaurant-interior-3.webp" alt="A lively dining room under warm pendant lights" width="2000" height="1423" loading="lazy">
+            <figcaption>Come as you are</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="visit" class="sunrise-section sunrise-visit">
+        <div class="sunrise-section-heading" data-reveal>
+          <span class="sunrise-eyebrow">WE'LL SAVE YOU A SEAT</span>
+          <h2>Find your way to the corner.</h2>
+        </div>
+        <div class="sunrise-visit-grid">
+          <article class="sunrise-visit-card" data-reveal>
+            <span class="sunrise-card-label">COME ON IN</span>
+            <h3>Sunrise Corner Diner</h3>
+            <p>789 Sample Road<br>Columbus, OH 43215</p>
+            <a class="sunrise-text-link" href="https://maps.google.com/?q=789+Sample+Road+Columbus+OH" target="_blank" rel="noopener">Get directions <span aria-hidden="true">↗</span></a>
+            <div class="sunrise-hours">
+              <h4>Opening hours</h4>
+              <ul>
+                <li><span>Monday–Friday</span><b>7am–3pm</b></li>
+                <li><span>Saturday</span><b>8am–3pm</b></li>
+                <li><span>Sunday</span><b>8am–2pm</b></li>
+              </ul>
+              <span class="sunrise-status sunrise-status-small" data-open-status aria-live="polite">Checking today's hours</span>
+            </div>
+          </article>
+          <div class="sunrise-inquiry" data-reveal>
+            <span class="sunrise-card-label">A QUESTION FOR US?</span>
+            <h3>Send a note.</h3>
+            <p>This sample form stays right here in the demo.</p>
+            <form class="demo-form sunrise-form" data-demo-form>
+              <label>Your name<input name="name" required minlength="2" placeholder="Name"></label>
+              <label>Email<input name="email" type="email" required placeholder="you@example.com"></label>
+              <label>Message<textarea name="message" required minlength="5" rows="3" placeholder="Ask about the menu or a visit"></textarea></label>
+              <button class="sunrise-button" type="submit">Send a message</button>
+              <div class="demo-form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="sunrise-section sunrise-faq">
+        <div class="sunrise-section-heading" data-reveal>
+          <span class="sunrise-eyebrow">GOOD TO KNOW</span>
+          <h2>A few quick answers.</h2>
+        </div>
+        <div class="sunrise-faq-list">
+          <details data-reveal><summary>When is breakfast served?</summary><p>Breakfast is served until 11am. The lunch menu starts at 11am.</p></details>
+          <details data-reveal><summary>Where can I find you?</summary><p>Sunrise Corner is a fictional diner concept at 789 Sample Road in Columbus, Ohio.</p></details>
+          <details data-reveal><summary>Can I send a question through this page?</summary><p>You can try the sample form above. It is for demonstration only and does not send a message.</p></details>
+        </div>
+      </section>
+
+      <section class="sunrise-closing" data-reveal>
+        <span class="sunrise-eyebrow">YOUR TABLE IS WAITING</span>
+        <h2>Make today a little more delicious.</h2>
+        <a class="sunrise-button sunrise-button-light" href="#menu">See the menu <span aria-hidden="true">↑</span></a>
+      </section>
+
+      <section class="sunrise-business-cta">
+        <div>
+          <span class="sunrise-eyebrow">A WEBSITE WITH YOUR KIND OF WELCOME</span>
+          <h2>Want a website like this for your business?</h2>
+        </div>
+        <a class="sunrise-button" href="../index.html#contact">Let's talk about your site <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+    <footer class="sunrise-footer">
+      <span>Sunrise Corner Diner · Fictional concept business · Columbus, OH</span>
+      <a href="tel:+15555550103">Call (555) 555-0103</a>
+    </footer>
+  </div>
+  <aside class="sunrise-mobile-bar" aria-label="Quick actions">
+    <a href="tel:+15555550103">Call</a>
+    <a href="#menu">Explore menu</a>
+  </aside>
+</body>
+</html>
