@@ -1,0 +1,1001 @@
+.copper-creek-demo {
+  --demo-bg: #F7F2E9;
+  --demo-ink: #173C42;
+  --demo-accent: #C96F4E;
+  --copper-ink: #173C42;
+  --copper-teal: #2A7778;
+  --copper-orange: #C96F4E;
+  --copper-sand: #F7F2E9;
+  --copper-paper: #FFFEFA;
+  background: var(--copper-sand);
+  color: var(--copper-ink);
+  font-family: var(--sans);
+  overflow-x: clip;
+}
+
+.copper-creek-demo .demo-site {
+  max-width: 1280px;
+  padding: 0 34px;
+}
+
+.copper-creek-header {
+  position: sticky;
+  top: 34px;
+  z-index: 15;
+  min-height: 78px;
+  margin: 0 -34px;
+  padding: 0 34px;
+  border: 0;
+  background: #F7F2E9F2;
+  color: var(--copper-ink);
+  box-shadow: 0 7px 22px #173C4210;
+  backdrop-filter: blur(12px);
+}
+
+.copper-creek-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--copper-ink);
+  font: 800 17px/1 var(--display);
+  letter-spacing: -.05em;
+}
+
+.copper-creek-mark {
+  display: grid;
+  width: 41px;
+  height: 41px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--copper-ink);
+  color: #EFB78F;
+  font: 800 10px var(--sans);
+  letter-spacing: .03em;
+}
+
+.copper-creek-logo small {
+  display: block;
+  margin-top: 6px;
+  color: #6A8280;
+  font: 700 7px var(--sans);
+  letter-spacing: .14em;
+}
+
+.copper-creek-nav {
+  gap: 20px;
+  font-size: 9px;
+}
+
+.copper-creek-nav > a:not(.copper-creek-emergency) {
+  color: #49696B;
+}
+
+.copper-creek-emergency {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 9px 13px;
+  background: var(--copper-orange);
+  color: white;
+  text-align: center;
+}
+
+.copper-creek-emergency span {
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: .05em;
+}
+
+.copper-creek-emergency b {
+  font-size: 10px;
+  font-weight: 900;
+}
+
+.copper-creek-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: .92fr 1.08fr;
+  align-items: center;
+  gap: clamp(25px, 5vw, 65px);
+  min-height: 580px;
+  padding: 45px 0 78px;
+}
+
+.copper-creek-hero-copy {
+  max-width: 520px;
+  padding-left: 12px;
+}
+
+.copper-creek-eyebrow {
+  display: inline-block;
+  color: var(--copper-teal);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .15em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.copper-creek-hero h1 {
+  margin: 17px 0;
+  color: var(--copper-ink);
+  font: 800 clamp(40px, 5vw, 65px)/1.02 var(--display);
+  letter-spacing: -.075em;
+}
+
+.copper-creek-hero-copy > p {
+  max-width: 430px;
+  margin: 0;
+  color: #607575;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.copper-creek-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 3px;
+  background: var(--copper-teal);
+  color: #fff;
+  cursor: pointer;
+  font: 800 10px var(--sans);
+  text-decoration: none;
+  transition: background-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+
+.copper-creek-button:hover {
+  transform: translateY(-2px);
+  background: #1D5F62;
+  box-shadow: 0 8px 18px #173C421A;
+}
+
+.copper-creek-call-button {
+  justify-content: flex-start;
+  min-height: 62px;
+  padding: 0 19px;
+  background: var(--copper-orange);
+  font-size: 11px;
+}
+
+.copper-creek-call-button:hover {
+  background: #AB583C;
+}
+
+.copper-creek-phone-icon {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 1px solid #FFFFFF66;
+  border-radius: 50%;
+  font-size: 15px;
+}
+
+.copper-creek-call-button small {
+  display: block;
+  margin-top: 4px;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .04em;
+}
+
+.copper-creek-hero-copy > .copper-creek-call-button {
+  margin-top: 22px;
+}
+
+.copper-creek-text-link {
+  display: inline-flex;
+  gap: 8px;
+  margin-top: 16px;
+  color: var(--copper-teal);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.copper-creek-sample-note {
+  display: block;
+  margin-top: 18px;
+  color: #82908B;
+  font-size: 8px;
+}
+
+.copper-creek-hero-photo,
+.copper-creek-work-photo {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  background: #D7D1C2;
+}
+
+.copper-creek-hero-photo {
+  min-height: 440px;
+  border-radius: 4px 38% 4px 4px;
+  box-shadow: 14px 14px 0 #C96F4E20;
+}
+
+.copper-creek-hero-photo img,
+.copper-creek-work-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s cubic-bezier(.2,.7,.2,1);
+}
+
+.copper-creek-hero-photo img {
+  position: absolute;
+  inset: 0;
+  object-position: center center;
+}
+
+.copper-creek-hero-photo:hover img,
+.copper-creek-work-photo:hover img {
+  transform: scale(1.055);
+}
+
+.copper-creek-hero-photo figcaption {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  padding: 10px 12px;
+  background: var(--copper-paper);
+  color: var(--copper-ink);
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.copper-creek-hero-urgent {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 17px clamp(17px, 3vw, 33px);
+  background: var(--copper-ink);
+  color: white;
+}
+
+.copper-creek-hero-urgent > span {
+  color: #D9E5DE;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.copper-creek-hero-urgent b {
+  color: #F0BD8E;
+  font-size: 12px;
+}
+
+.copper-creek-hero-urgent i {
+  margin-left: 7px;
+  font-style: normal;
+}
+
+.copper-creek-section {
+  padding: 78px clamp(18px, 5.5vw, 68px);
+  scroll-margin-top: 128px;
+}
+
+.copper-creek-section-heading {
+  max-width: 650px;
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.copper-creek-section-heading h2,
+.copper-creek-story-copy h2,
+.copper-creek-area-copy h2,
+.copper-creek-estimate-info h2 {
+  margin: 11px 0 9px;
+  color: var(--copper-ink);
+  font: 800 clamp(31px, 4vw, 47px)/1.08 var(--display);
+  letter-spacing: -.065em;
+}
+
+.copper-creek-section-heading p {
+  margin: 0;
+  color: #6B7F7C;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.copper-creek-services {
+  background: var(--copper-paper);
+}
+
+.copper-creek-service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.copper-creek-service-card {
+  display: flex;
+  min-height: 220px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 21px 18px;
+  border: 1px solid #E5E0D5;
+  border-radius: 4px;
+  background: #FBFAF5;
+  transition: transform .2s ease, border-color .2s ease;
+}
+
+.copper-creek-service-card:hover {
+  transform: translateY(-4px);
+  border-color: #C88A6B;
+}
+
+.copper-creek-service-highlight {
+  border-color: #D8A38A;
+  background: #F6E9DC;
+}
+
+.copper-creek-service-icon {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid #C96F4E70;
+  border-radius: 50%;
+  color: var(--copper-orange);
+  font: 800 9px var(--sans);
+}
+
+.copper-creek-service-card h3 {
+  margin: 16px 0 7px;
+  color: var(--copper-ink);
+  font: 800 15px var(--display);
+  letter-spacing: -.04em;
+}
+
+.copper-creek-service-card p {
+  margin: 0 0 18px;
+  color: #6B7F7C;
+  font-size: 9px;
+  line-height: 1.65;
+}
+
+.copper-creek-service-card a {
+  display: inline-flex;
+  gap: 7px;
+  margin-top: auto;
+  color: var(--copper-teal);
+  font-size: 8px;
+  font-weight: 800;
+}
+
+.copper-creek-disclaimer {
+  max-width: 1050px;
+  margin: 17px auto 0;
+  color: #89938D;
+  font-size: 8px;
+}
+
+.copper-creek-photo-story {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  align-items: center;
+  gap: clamp(30px, 6vw, 77px);
+  padding: 68px clamp(18px, 5.5vw, 68px);
+  background: #EAE4D8;
+}
+
+.copper-creek-work-photo {
+  min-height: 400px;
+  border-radius: 4px;
+}
+
+.copper-creek-work-photo img {
+  position: absolute;
+  inset: 0;
+  object-position: center 45%;
+}
+
+.copper-creek-story-copy {
+  max-width: 510px;
+}
+
+.copper-creek-story-copy h2 {
+  margin-top: 14px;
+}
+
+.copper-creek-story-copy p {
+  max-width: 440px;
+  margin: 0 0 20px;
+  color: #637774;
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.copper-creek-process {
+  background: var(--copper-ink);
+}
+
+.copper-creek-process .copper-creek-section-heading h2 {
+  color: white;
+}
+
+.copper-creek-process .copper-creek-section-heading .copper-creek-eyebrow {
+  color: #F0BD8E;
+}
+
+.copper-creek-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.copper-creek-steps article {
+  min-height: 180px;
+  padding: 21px;
+  border-top: 1px solid #75908B;
+  background: #1C484A;
+}
+
+.copper-creek-steps article > span {
+  color: #F0BD8E;
+  font: 800 10px var(--sans);
+}
+
+.copper-creek-steps h3 {
+  margin: 20px 0 8px;
+  color: #fff;
+  font: 800 16px var(--display);
+}
+
+.copper-creek-steps p {
+  max-width: 240px;
+  margin: 0;
+  color: #D2E0DB;
+  font-size: 9px;
+  line-height: 1.7;
+}
+
+.copper-creek-areas {
+  display: grid;
+  grid-template-columns: 1fr .8fr;
+  align-items: center;
+  gap: 35px;
+}
+
+.copper-creek-area-copy h2 {
+  max-width: 540px;
+}
+
+.copper-creek-area-copy p {
+  max-width: 490px;
+  margin: 0 0 16px;
+  color: #637774;
+  font-size: 11px;
+  line-height: 1.75;
+}
+
+.copper-creek-area-list {
+  padding: 24px;
+  border: 1px solid #E0D8C8;
+  background: #FFFEFA;
+}
+
+.copper-creek-area-label {
+  color: var(--copper-orange);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+
+.copper-creek-area-list ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 17px 0;
+  padding: 0;
+  color: var(--copper-ink);
+  font: 800 13px var(--display);
+  list-style: none;
+}
+
+.copper-creek-area-list li::before {
+  margin-right: 7px;
+  color: var(--copper-teal);
+  content: "•";
+}
+
+.copper-creek-area-list small {
+  color: #818C85;
+  font-size: 8px;
+}
+
+.copper-creek-estimate {
+  display: grid;
+  grid-template-columns: .88fr 1.12fr;
+  align-items: start;
+  gap: clamp(27px, 5vw, 64px);
+  background: #EAE4D8;
+}
+
+.copper-creek-estimate-info h2 {
+  margin-top: 14px;
+}
+
+.copper-creek-estimate-info > p {
+  max-width: 430px;
+  margin: 0 0 20px;
+  color: #637774;
+  font-size: 11px;
+  line-height: 1.75;
+}
+
+.copper-creek-location {
+  margin-top: 25px;
+  padding-top: 18px;
+  border-top: 1px solid #D4CBBB;
+}
+
+.copper-creek-location p {
+  margin: 8px 0;
+  color: var(--copper-ink);
+  font: 800 15px var(--display);
+}
+
+.copper-creek-location > a {
+  color: var(--copper-teal);
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.copper-creek-hours {
+  margin-top: 21px;
+}
+
+.copper-creek-hours h3 {
+  margin: 0 0 8px;
+  color: var(--copper-ink);
+  font: 800 12px var(--display);
+}
+
+.copper-creek-hours ul {
+  margin: 0 0 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.copper-creek-hours li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 0;
+  border-bottom: 1px dashed #D3C9B8;
+  color: #647875;
+  font-size: 9px;
+}
+
+.copper-creek-hours li b {
+  color: var(--copper-ink);
+}
+
+.copper-creek-hours small {
+  color: #818C85;
+  font-size: 8px;
+}
+
+.copper-creek-form-card {
+  padding: clamp(23px, 4vw, 37px);
+  border: 1px solid #E0D8C8;
+  background: #FFFEFA;
+  box-shadow: 0 15px 40px #173C4210;
+}
+
+.copper-creek-form-card h3 {
+  margin: 12px 0 19px;
+  color: var(--copper-ink);
+  font: 800 22px var(--display);
+}
+
+.copper-creek-form {
+  display: grid;
+  gap: 11px;
+}
+
+.copper-creek-form label {
+  color: #536D69;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.copper-creek-form input,
+.copper-creek-form select,
+.copper-creek-form textarea {
+  display: block;
+  width: 100%;
+  min-height: 42px;
+  margin-top: 5px;
+  padding: 10px;
+  border: 1px solid #D8DED3;
+  border-radius: 3px;
+  background: #fff;
+  color: var(--copper-ink);
+  font: 10px var(--sans);
+}
+
+.copper-creek-form textarea {
+  resize: vertical;
+}
+
+.copper-creek-form input:focus,
+.copper-creek-form select:focus,
+.copper-creek-form textarea:focus {
+  outline: 2px solid #2A777830;
+  border-color: var(--copper-teal);
+}
+
+.copper-creek-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.copper-creek-form .copper-creek-button {
+  justify-self: start;
+  margin-top: 3px;
+}
+
+.copper-creek-form .demo-form-status {
+  min-height: 15px;
+  color: #246A62;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.copper-creek-demo-note {
+  margin: 8px 0 0;
+  color: #86918A;
+  font-size: 8px;
+}
+
+.copper-creek-faq {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.copper-creek-faq-list {
+  display: grid;
+  gap: 9px;
+}
+
+.copper-creek-faq-list details {
+  padding: 17px 19px;
+  border: 1px solid #E2DCCF;
+  background: #FFFEFA;
+}
+
+.copper-creek-faq-list summary {
+  color: var(--copper-ink);
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.copper-creek-faq-list p {
+  margin: 11px 0 0;
+  color: #687B76;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.copper-creek-closing {
+  display: grid;
+  justify-items: center;
+  padding: 59px 22px;
+  background: var(--copper-ink);
+  text-align: center;
+}
+
+.copper-creek-closing .copper-creek-eyebrow {
+  color: #F0BD8E;
+}
+
+.copper-creek-closing h2 {
+  margin: 12px 0 23px;
+  color: white;
+  font: 800 clamp(34px, 5vw, 56px)/1 var(--display);
+  letter-spacing: -.065em;
+}
+
+.copper-creek-business-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 41px clamp(18px, 5.5vw, 68px);
+  background: #EAE4D8;
+}
+
+.copper-creek-business-cta h2 {
+  max-width: 560px;
+  margin: 10px 0 0;
+  color: var(--copper-ink);
+  font: 800 clamp(24px, 3vw, 33px)/1.1 var(--display);
+  letter-spacing: -.06em;
+}
+
+.copper-creek-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 13px;
+  flex-wrap: wrap;
+  padding: 23px clamp(18px, 5.5vw, 68px);
+  background: #102E34;
+  color: #D6E1D9;
+  font-size: 9px;
+}
+
+.copper-creek-footer a {
+  color: #F0BD8E;
+  font-weight: 800;
+}
+
+.copper-creek-mobile-bar {
+  display: none;
+}
+
+.copper-creek-enhanced [data-reveal] {
+  opacity: 0;
+  transform: translateY(15px);
+  transition: opacity .55s ease, transform .55s ease;
+}
+
+.copper-creek-enhanced [data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (max-width: 900px) {
+  .copper-creek-demo .demo-site {
+    padding: 0 22px;
+  }
+
+  .copper-creek-header {
+    margin: 0 -22px;
+    padding: 0 22px;
+  }
+
+  .copper-creek-nav {
+    gap: 12px;
+  }
+
+  .copper-creek-emergency {
+    padding: 8px;
+  }
+
+  .copper-creek-service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .copper-creek-demo .demo-site {
+    padding: 0 17px;
+  }
+
+  .copper-creek-header {
+    top: 34px;
+    min-height: 65px;
+    margin: 0 -17px;
+    padding: 0 14px;
+  }
+
+  .copper-creek-logo {
+    gap: 7px;
+    font-size: 13px;
+  }
+
+  .copper-creek-mark {
+    width: 33px;
+    height: 33px;
+    font-size: 8px;
+  }
+
+  .copper-creek-logo small {
+    font-size: 6px;
+    letter-spacing: .09em;
+  }
+
+  .copper-creek-nav {
+    gap: 0;
+  }
+
+  .copper-creek-nav > a:not(.copper-creek-emergency) {
+    display: none;
+  }
+
+  .copper-creek-emergency {
+    padding: 7px;
+  }
+
+  .copper-creek-nav .copper-creek-emergency {
+    min-height: 34px;
+    padding: 5px 7px;
+  }
+
+  .copper-creek-emergency span {
+    font-size: 6px;
+  }
+
+  .copper-creek-emergency b {
+    font-size: 8px;
+  }
+
+  .copper-creek-hero {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    min-height: 0;
+    padding: 36px 0 80px;
+  }
+
+  .copper-creek-hero-copy {
+    padding-left: 0;
+  }
+
+  .copper-creek-hero h1 {
+    max-width: 440px;
+    font-size: clamp(41px, 12vw, 57px);
+  }
+
+  .copper-creek-hero-copy > p {
+    font-size: 12px;
+  }
+
+  .copper-creek-hero-photo {
+    min-height: 300px;
+    border-radius: 4px 30% 4px 4px;
+    box-shadow: 9px 9px 0 #C96F4E20;
+  }
+
+  .copper-creek-hero-urgent {
+    padding: 14px 15px;
+  }
+
+  .copper-creek-hero-urgent > span {
+    font-size: 8px;
+  }
+
+  .copper-creek-hero-urgent b {
+    font-size: 10px;
+  }
+
+  .copper-creek-section {
+    padding: 55px 17px;
+  }
+
+  .copper-creek-section-heading {
+    margin-bottom: 25px;
+  }
+
+  .copper-creek-section-heading h2,
+  .copper-creek-story-copy h2,
+  .copper-creek-area-copy h2,
+  .copper-creek-estimate-info h2 {
+    font-size: 34px;
+  }
+
+  .copper-creek-service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .copper-creek-service-card {
+    min-height: 190px;
+  }
+
+  .copper-creek-photo-story {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 43px 17px;
+  }
+
+  .copper-creek-work-photo {
+    min-height: 300px;
+  }
+
+  .copper-creek-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .copper-creek-steps article {
+    min-height: 145px;
+  }
+
+  .copper-creek-areas,
+  .copper-creek-estimate {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .copper-creek-area-list {
+    padding: 20px;
+  }
+
+  .copper-creek-estimate-info {
+    max-width: 500px;
+  }
+
+  .copper-creek-form-card {
+    padding: 21px;
+  }
+
+  .copper-creek-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .copper-creek-business-cta {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 36px 19px;
+  }
+
+  .copper-creek-business-cta h2 {
+    font-size: 28px;
+  }
+
+  .copper-creek-footer {
+    padding: 22px 18px 90px;
+  }
+
+  .copper-creek-mobile-bar {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 30;
+    display: grid;
+    grid-template-columns: 1fr 1.45fr;
+    gap: 9px;
+    padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+    background: #102E34;
+    box-shadow: 0 -8px 24px #102E3426;
+  }
+
+  .copper-creek-mobile-bar a {
+    display: grid;
+    min-height: 43px;
+    place-items: center;
+    border-radius: 3px;
+    background: var(--copper-orange);
+    color: white;
+    font-size: 10px;
+    font-weight: 800;
+  }
+
+  .copper-creek-mobile-bar a:last-child {
+    background: #F0BD8E;
+    color: var(--copper-ink);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .copper-creek-demo *,
+  .copper-creek-demo *::before,
+  .copper-creek-demo *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+
+  .copper-creek-enhanced [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}
