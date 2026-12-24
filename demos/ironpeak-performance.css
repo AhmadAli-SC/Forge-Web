@@ -1,0 +1,867 @@
+.ironpeak-demo {
+  --demo-bg: #111512;
+  --demo-ink: #F2F4EC;
+  --demo-accent: #C6F246;
+  --iron-lime: #C6F246;
+  --iron-black: #111512;
+  --iron-dark: #191E1A;
+  --iron-muted: #9BA59C;
+  background: var(--iron-black);
+  color: #F2F4EC;
+  font-family: var(--sans);
+  overflow-x: clip;
+}
+
+.ironpeak-demo .demo-site {
+  max-width: 1280px;
+  padding: 0 34px;
+}
+
+.ironpeak-header {
+  position: sticky;
+  top: 34px;
+  z-index: 15;
+  min-height: 78px;
+  margin: 0 -34px;
+  padding: 0 34px;
+  border: 0;
+  background: #111512F2;
+  color: #F2F4EC;
+  backdrop-filter: blur(12px);
+}
+
+.ironpeak-logo {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #fff;
+  font: 900 14px/1 var(--display);
+  letter-spacing: .04em;
+}
+
+.ironpeak-logo > b {
+  color: var(--iron-lime);
+  font-size: 19px;
+  line-height: .8;
+}
+
+.ironpeak-logo span:last-child {
+  position: relative;
+}
+
+.ironpeak-logo small {
+  display: block;
+  margin-top: 7px;
+  color: #A0AAA1;
+  font: 700 8px var(--sans);
+  letter-spacing: .17em;
+}
+
+.ironpeak-nav {
+  gap: 27px;
+  font-size: 10px;
+}
+
+.ironpeak-nav a:not(.ironpeak-nav-pass) {
+  color: #DCE1D8;
+}
+
+.ironpeak-nav-pass {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 42px;
+  padding: 0 16px;
+  background: var(--iron-lime);
+  color: #141A12;
+  font-size: 10px;
+  font-weight: 900;
+}
+
+.ironpeak-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 570px;
+  overflow: hidden;
+  background: #222A25;
+}
+
+.ironpeak-hero-image,
+.ironpeak-hero-shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.ironpeak-hero-image {
+  object-fit: cover;
+  object-position: center 45%;
+  transition: transform .75s cubic-bezier(.2,.7,.2,1);
+}
+
+.ironpeak-hero:hover .ironpeak-hero-image {
+  transform: scale(1.025);
+}
+
+.ironpeak-hero-shade {
+  background: linear-gradient(90deg, #111512F2 0%, #111512D9 42%, #11151255 78%, #11151222 100%), linear-gradient(0deg, #11151280, transparent 45%);
+}
+
+.ironpeak-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 690px;
+  padding: 79px clamp(23px, 7vw, 88px);
+}
+
+.ironpeak-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--iron-lime);
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: .17em;
+}
+
+.ironpeak-eyebrow i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: var(--iron-lime);
+  transform: rotate(45deg);
+}
+
+.ironpeak-hero h1 {
+  margin: 23px 0 18px;
+  color: #F7F9F3;
+  font: 900 clamp(58px, 8vw, 100px)/.82 var(--display);
+  letter-spacing: -.085em;
+  text-transform: uppercase;
+}
+
+.ironpeak-hero h1 em {
+  color: var(--iron-lime);
+  font-style: normal;
+}
+
+.ironpeak-hero-content > p {
+  max-width: 440px;
+  margin: 0;
+  color: #D0D6CE;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.ironpeak-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.ironpeak-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 49px;
+  padding: 0 19px;
+  border: 0;
+  background: var(--iron-lime);
+  color: #111711;
+  cursor: pointer;
+  font: 900 10px var(--sans);
+  text-decoration: none;
+  transition: transform .2s ease, background-color .2s ease, box-shadow .2s ease;
+}
+
+.ironpeak-button:hover {
+  transform: translateY(-2px);
+  background: #D9FF7D;
+  box-shadow: 0 8px 20px #C6F24630;
+}
+
+.ironpeak-secondary {
+  color: #F2F4EC;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.ironpeak-note {
+  display: block;
+  margin-top: 21px;
+  color: #B5BDB4;
+  font-size: 9px;
+}
+
+.ironpeak-hero-index {
+  position: absolute;
+  right: 28px;
+  bottom: 23px;
+  color: #FFFFFFA6;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .18em;
+}
+
+.ironpeak-section {
+  padding: 82px clamp(18px, 6vw, 74px);
+  scroll-margin-top: 128px;
+}
+
+.ironpeak-section-head {
+  max-width: 610px;
+  margin-bottom: 35px;
+}
+
+.ironpeak-section-head h2,
+.ironpeak-visit-copy h2,
+.ironpeak-pass-copy h2 {
+  margin: 16px 0 10px;
+  color: #F4F6F0;
+  font: 900 clamp(34px, 5vw, 58px)/.98 var(--display);
+  letter-spacing: -.07em;
+}
+
+.ironpeak-section-head > p,
+.ironpeak-visit-copy > p,
+.ironpeak-pass-copy > p {
+  max-width: 490px;
+  margin: 0;
+  color: var(--iron-muted);
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.ironpeak-class-list {
+  border-top: 1px solid #39413B;
+}
+
+.ironpeak-class {
+  display: grid;
+  grid-template-columns: 52px 1fr auto;
+  align-items: center;
+  gap: 20px;
+  min-height: 105px;
+  border-bottom: 1px solid #39413B;
+}
+
+.ironpeak-class-number {
+  color: var(--iron-lime);
+  font: 900 11px var(--display);
+}
+
+.ironpeak-class h3 {
+  margin: 0;
+  color: #F5F7F1;
+  font: 800 17px var(--display);
+  letter-spacing: -.03em;
+}
+
+.ironpeak-class p {
+  margin: 6px 0 0;
+  color: #929C93;
+  font-size: 10px;
+}
+
+.ironpeak-class-time {
+  min-width: 125px;
+  color: #A9B2A9;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-align: right;
+}
+
+.ironpeak-class-time b,
+.ironpeak-class-time small {
+  display: block;
+  margin-top: 7px;
+  color: var(--iron-lime);
+  font-size: 11px;
+}
+
+.ironpeak-class-time small {
+  margin-top: 4px;
+  color: #A9B2A9;
+  font-size: 8px;
+}
+
+.ironpeak-membership {
+  background: #191E1A;
+}
+
+.ironpeak-membership .ironpeak-section-head {
+  max-width: 720px;
+}
+
+.ironpeak-membership-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.ironpeak-member-card {
+  display: flex;
+  min-height: 225px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 25px 22px;
+  border: 1px solid #38413A;
+  background: #151A16;
+  transition: transform .2s ease, border-color .2s ease;
+}
+
+.ironpeak-member-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--iron-lime);
+}
+
+.ironpeak-member-featured {
+  border-color: #C6F24680;
+  background: #20271E;
+}
+
+.ironpeak-member-label {
+  color: var(--iron-lime);
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: .15em;
+}
+
+.ironpeak-member-card h3 {
+  margin: 19px 0 8px;
+  color: #F5F7F1;
+  font: 900 27px var(--display);
+  letter-spacing: -.055em;
+}
+
+.ironpeak-member-card p {
+  max-width: 250px;
+  margin: 0 0 20px;
+  color: #9CA69D;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.ironpeak-member-card a {
+  display: inline-flex;
+  gap: 9px;
+  margin-top: auto;
+  color: #F4F6F0;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.ironpeak-member-card a span {
+  color: var(--iron-lime);
+}
+
+.ironpeak-visit {
+  display: grid;
+  grid-template-columns: 1.06fr .94fr;
+  align-items: center;
+  gap: clamp(30px, 6vw, 75px);
+}
+
+.ironpeak-visit-photo {
+  position: relative;
+  min-height: 420px;
+  overflow: hidden;
+  background: #222A25;
+}
+
+.ironpeak-visit-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s cubic-bezier(.2,.7,.2,1);
+}
+
+.ironpeak-visit-photo:hover img {
+  transform: scale(1.05);
+}
+
+.ironpeak-photo-caption {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  padding: 10px 12px;
+  background: var(--iron-lime);
+  color: #111711;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: .12em;
+}
+
+.ironpeak-visit-copy address {
+  margin-top: 20px;
+  color: #E5E9E0;
+  font-size: 11px;
+  font-style: normal;
+  line-height: 1.7;
+}
+
+.ironpeak-text-link {
+  display: inline-flex;
+  gap: 9px;
+  margin-top: 8px;
+  color: var(--iron-lime);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.ironpeak-hours {
+  margin-top: 25px;
+  padding-top: 18px;
+  border-top: 1px solid #3A423B;
+}
+
+.ironpeak-hours h3 {
+  margin: 0 0 9px;
+  color: #F2F4EC;
+  font: 800 12px var(--display);
+}
+
+.ironpeak-hours ul {
+  margin: 0 0 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.ironpeak-hours li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 0;
+  color: #A5AEA5;
+  font-size: 9px;
+}
+
+.ironpeak-hours li b {
+  color: #EFF2EA;
+}
+
+.ironpeak-hours > span {
+  color: #89938A;
+  font-size: 8px;
+}
+
+.ironpeak-pass {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: clamp(30px, 6vw, 80px);
+  align-items: center;
+  background: #191E1A;
+}
+
+.ironpeak-pass-copy h2 {
+  font-size: clamp(39px, 5.5vw, 63px);
+}
+
+.ironpeak-phone {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 26px;
+  color: #A3ADA4;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+.ironpeak-phone b {
+  color: var(--iron-lime);
+  font: 800 15px var(--display);
+  letter-spacing: 0;
+}
+
+.ironpeak-form-wrap {
+  padding: clamp(23px, 4vw, 38px);
+  border: 1px solid #343D36;
+  background: #111512;
+}
+
+.ironpeak-form-label {
+  color: var(--iron-lime);
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: .15em;
+}
+
+.ironpeak-form-wrap h3 {
+  margin: 12px 0 7px;
+  color: #F4F6F0;
+  font: 800 22px var(--display);
+}
+
+.ironpeak-form-wrap > p {
+  margin: 0 0 19px;
+  color: #9BA59C;
+  font-size: 10px;
+}
+
+.ironpeak-form {
+  display: grid;
+  gap: 12px;
+}
+
+.ironpeak-form label {
+  color: #D3D9D0;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.ironpeak-form input,
+.ironpeak-form select {
+  display: block;
+  width: 100%;
+  min-height: 42px;
+  margin-top: 5px;
+  padding: 10px;
+  border: 1px solid #3C463E;
+  border-radius: 0;
+  background: #1D231F;
+  color: #F2F4EC;
+  font: 11px var(--sans);
+}
+
+.ironpeak-form input:focus,
+.ironpeak-form select:focus {
+  outline: 2px solid #C6F24640;
+  border-color: var(--iron-lime);
+}
+
+.ironpeak-form .ironpeak-button {
+  justify-self: start;
+  margin-top: 3px;
+}
+
+.ironpeak-form .demo-form-status {
+  min-height: 15px;
+  color: var(--iron-lime);
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.ironpeak-faq {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.ironpeak-faq-list {
+  display: grid;
+  gap: 9px;
+}
+
+.ironpeak-faq-list details {
+  padding: 17px 19px;
+  border: 1px solid #343D36;
+  background: #191E1A;
+}
+
+.ironpeak-faq-list summary {
+  color: #EFF2EA;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.ironpeak-faq-list p {
+  margin: 12px 0 0;
+  color: #A2ACA3;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.ironpeak-closing {
+  display: grid;
+  justify-items: center;
+  padding: 68px 22px;
+  background: var(--iron-lime);
+  color: #111711;
+  text-align: center;
+}
+
+.ironpeak-closing .ironpeak-eyebrow {
+  color: #29341D;
+}
+
+.ironpeak-closing .ironpeak-eyebrow i {
+  background: #29341D;
+}
+
+.ironpeak-closing h2 {
+  margin: 14px 0 24px;
+  color: #111711;
+  font: 900 clamp(36px, 5.2vw, 60px)/1 var(--display);
+  letter-spacing: -.075em;
+}
+
+.ironpeak-closing .ironpeak-button {
+  background: #111711;
+  color: var(--iron-lime);
+}
+
+.ironpeak-business-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 44px clamp(18px, 6vw, 74px);
+  background: #212722;
+}
+
+.ironpeak-business-cta h2 {
+  max-width: 560px;
+  margin: 11px 0 0;
+  color: #F2F4EC;
+  font: 800 clamp(25px, 3vw, 34px)/1.1 var(--display);
+  letter-spacing: -.06em;
+}
+
+.ironpeak-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 24px clamp(18px, 6vw, 74px);
+  background: #0B0E0C;
+  color: #A4ADA5;
+  font-size: 9px;
+}
+
+.ironpeak-footer a {
+  color: var(--iron-lime);
+  font-weight: 800;
+}
+
+.ironpeak-mobile-bar {
+  display: none;
+}
+
+.ironpeak-enhanced [data-reveal] {
+  opacity: 0;
+  transform: translateY(17px);
+  transition: opacity .55s ease, transform .55s ease;
+}
+
+.ironpeak-enhanced [data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (max-width: 850px) {
+  .ironpeak-demo .demo-site {
+    padding: 0 22px;
+  }
+
+  .ironpeak-header {
+    margin: 0 -22px;
+    padding: 0 22px;
+  }
+
+  .ironpeak-visit {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding-right: 22px;
+    padding-left: 22px;
+  }
+
+  .ironpeak-visit-photo {
+    min-height: 350px;
+  }
+}
+
+@media (max-width: 640px) {
+  .ironpeak-demo .demo-site {
+    padding: 0 17px;
+  }
+
+  .ironpeak-header {
+    top: 34px;
+    min-height: 65px;
+    margin: 0 -17px;
+    padding: 0 16px;
+  }
+
+  .ironpeak-logo {
+    gap: 5px;
+    font-size: 11px;
+  }
+
+  .ironpeak-logo > b {
+    font-size: 15px;
+  }
+
+  .ironpeak-logo small {
+    font-size: 7px;
+  }
+
+  .ironpeak-nav {
+    gap: 0;
+  }
+
+  .ironpeak-nav a:not(.ironpeak-nav-pass) {
+    display: none;
+  }
+
+  .ironpeak-nav-pass {
+    min-height: 37px;
+    padding: 0 10px;
+    font-size: 8px;
+  }
+
+  .ironpeak-hero {
+    min-height: 570px;
+    align-items: flex-end;
+  }
+
+  .ironpeak-hero-image {
+    object-position: 58% center;
+  }
+
+  .ironpeak-hero-shade {
+    background: linear-gradient(0deg, #111512F5 0%, #111512D9 42%, #11151244 100%);
+  }
+
+  .ironpeak-hero-content {
+    padding: 38px 21px 52px;
+  }
+
+  .ironpeak-hero h1 {
+    font-size: clamp(58px, 17vw, 79px);
+  }
+
+  .ironpeak-hero-content > p {
+    font-size: 12px;
+  }
+
+  .ironpeak-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 21px;
+  }
+
+  .ironpeak-section {
+    padding: 58px 18px;
+  }
+
+  .ironpeak-section-head h2,
+  .ironpeak-visit-copy h2,
+  .ironpeak-pass-copy h2 {
+    font-size: 39px;
+  }
+
+  .ironpeak-class {
+    grid-template-columns: 27px 1fr;
+    gap: 10px 13px;
+    padding: 17px 0;
+  }
+
+  .ironpeak-class-time {
+    grid-column: 2;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-align: left;
+  }
+
+  .ironpeak-class-time b,
+  .ironpeak-class-time small {
+    display: inline;
+    margin: 0;
+  }
+
+  .ironpeak-membership-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ironpeak-member-card {
+    min-height: 185px;
+  }
+
+  .ironpeak-visit,
+  .ironpeak-pass {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .ironpeak-visit-photo {
+    min-height: 270px;
+  }
+
+  .ironpeak-faq {
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .ironpeak-business-cta {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 37px 20px;
+  }
+
+  .ironpeak-business-cta h2 {
+    font-size: 29px;
+  }
+
+  .ironpeak-footer {
+    padding: 22px 18px 90px;
+  }
+
+  .ironpeak-mobile-bar {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 30;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 9px;
+    padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+    background: #0B0E0C;
+    box-shadow: 0 -8px 24px #0006;
+  }
+
+  .ironpeak-mobile-bar a {
+    display: grid;
+    min-height: 43px;
+    place-items: center;
+    background: var(--iron-lime);
+    color: #111711;
+    font-size: 10px;
+    font-weight: 900;
+  }
+
+  .ironpeak-mobile-bar a:first-child {
+    border: 1px solid #C6F246;
+    background: transparent;
+    color: #F2F4EC;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ironpeak-demo *,
+  .ironpeak-demo *::before,
+  .ironpeak-demo *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+
+  .ironpeak-enhanced [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}
