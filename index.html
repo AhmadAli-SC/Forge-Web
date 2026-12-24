@@ -16,7 +16,6 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="home-theme.css">
   <script defer src="config.js"></script>
-  <script defer src="review-core.js"></script>
   <script defer src="reviews.js"></script>
   <script defer src="app.js"></script>
 </head>
@@ -50,7 +49,7 @@
             <div class="laptop-screen">
               <div class="laptop-toolbar"><span></span><span></span><span></span><div>brickandbasil.com</div></div>
               <div class="laptop-preview">
-                <img src="demos/public/images/pizza/hero.jpg" alt="">
+                <img src="demos/public/images/hero-oven.webp" alt="">
                 <div class="laptop-preview-shade"></div>
                 <div class="laptop-preview-nav"><b>BRICK &amp; BASIL</b><span>MENU&nbsp;&nbsp; ABOUT&nbsp;&nbsp; CONTACT</span></div>
                 <div class="laptop-preview-copy"><small>WOOD FIRED PIZZA · AUSTIN, TEXAS</small><strong>Good food.<br>Good company.</strong><span>View our menu&nbsp; →</span></div>
@@ -86,7 +85,7 @@
 
     <section id="demos" class="section demos-section">
       <div class="container">
-        <div class="section-heading reveal"><div><span class="eyebrow eyebrow-cyan">A FEEL FOR WHAT'S POSSIBLE</span><h2>Five concepts.<br><em>Built for real life.</em></h2></div><p>These are fictional sample businesses to show different ways your site can work. Yours will be made around your business.</p></div>
+        <div class="section-heading reveal"><div><span class="eyebrow eyebrow-cyan">A FEEL FOR WHAT'S POSSIBLE</span><h2>Six concepts.<br><em>Built for real life.</em></h2></div><p>These are fictional sample businesses to show different ways your site can work. Yours will be made around your business.</p></div>
         <article class="demo-card demo-featured glass-panel reveal">
           <div class="demo-featured-visual">
             <div class="demo-art-frame featured-screen">
@@ -101,6 +100,7 @@
           <article class="demo-card glass-panel reveal"><div class="demo-art-frame"><div class="demo-art art-diner"><div class="diner-sun">☀</div><div class="diner-script">Sunrise Corner</div><div class="diner-big">DINER</div><div class="diner-sub">BREAKFAST · LUNCH · GOOD COMPANY</div></div></div><div class="demo-card-body"><span class="concept-label">CONCEPT DEMO</span><h3>Sunrise Corner Diner</h3><p>A familiar neighborhood spot, online.</p><div class="feature-tags"><span>Hours</span><span>Menu</span><span>Gallery</span></div><a class="text-link" href="demos/sunrise-corner.html">View demo <span>→</span></a></div></article>
           <article class="demo-card glass-panel reveal"><div class="demo-art-frame"><div class="demo-art art-gym"><div class="gym-lines"></div><div class="gym-brand">IRONPEAK<span> / PERFORMANCE</span></div><div class="gym-big">BUILT<br>BY YOU.</div><div class="gym-bottom">DENVER · FIND YOUR STRONG</div></div></div><div class="demo-card-body"><span class="concept-label">CONCEPT DEMO</span><h3>IronPeak Performance</h3><p>Strong, straightforward and ready to move.</p><div class="feature-tags"><span>Class schedule</span><span>Memberships</span><span>Day pass</span></div><a class="text-link" href="demos/ironpeak-performance.html">View demo <span>→</span></a></div></article>
           <article class="demo-card glass-panel reveal"><div class="demo-art-frame"><div class="demo-art art-dental"><div class="dental-spark">✦</div><div class="dental-logo">Bright<span>Smile</span></div><div class="dental-large">Care that<br>feels good.</div><div class="dental-round">FAMILY DENTAL<br>CHARLOTTE, NC</div></div></div><div class="demo-card-body"><span class="concept-label">CONCEPT DEMO</span><h3>BrightSmile Family Dental</h3><p>A calm first step to a healthier smile.</p><div class="feature-tags"><span>Services</span><span>Insurance</span><span>Appointments</span></div><a class="text-link" href="demos/brightsmile-family-dental.html">View demo <span>→</span></a></div></article>
+          <article class="demo-card glass-panel reveal"><div class="demo-art-frame"><div class="demo-art art-plumbing"><img src="demos/public/images/plumber-with-pipe.webp" alt="Plumber holding a pipe during a repair" loading="lazy"><div class="plumbing-art-copy"><span>PHOENIX, ARIZONA</span><strong>COPPER CREEK</strong><b>PLUMBING</b><small>CALL (555) 555-0106</small></div></div></div><div class="demo-card-body"><span class="concept-label">CONCEPT DEMO</span><h3>Copper Creek Plumbing</h3><p>Emergency calls, service details and estimate requests.</p><div class="feature-tags"><span>Emergency call</span><span>Service areas</span><span>Free estimate</span></div><a class="text-link" href="demos/copper-creek-plumbing.html">View demo <span>→</span></a></div></article>
         </div>
       </div>
     </section>
@@ -127,7 +127,11 @@
     <section id="pricing" class="pricing-section section-soft">
       <div class="container">
         <div class="section-heading pricing-heading reveal"><div><span class="eyebrow eyebrow-cyan">CLEAR PRICING, NO SURPRISES</span><h2>A good website<br><em>should be simple.</em></h2></div><p>Choose the website package that fits your business and your next step.</p></div>
-        <div class="founding-banner glass-panel reveal"><span class="founding-icon" aria-hidden="true">✦</span><p><strong>Founding offer:</strong> our first 5 clients get Starter for $399 in exchange for an honest review and permission to show their website.</p></div>
+        <aside id="seasonal-banner" class="seasonal-banner glass-panel reveal" aria-labelledby="seasonal-banner-headline" hidden>
+          <span class="seasonal-banner-icon" aria-hidden="true">✦</span>
+          <div class="seasonal-banner-copy"><h3 id="seasonal-banner-headline"></h3><p></p></div>
+          <a class="button" href="#contact"></a>
+        </aside>
         <div class="pricing-cards">
           <article class="price-card glass-panel reveal business-plan">
             <div class="price-card-top"><span class="plan-pill">MOST POPULAR</span><h3>Business</h3><p>More room to share what makes your business unique.</p><div class="price"><span>$</span>899</div><p class="plan-timing">5–7 days</p></div>
@@ -165,41 +169,21 @@
       <details class="faq-item glass-panel"><summary>Can you redesign my existing website?</summary><p>Start with a free homepage preview. Payment is 50% on approval and 50% before launch.</p></details>
       <details class="faq-item glass-panel"><summary>What does the Care Plan include?</summary><p>The optional $49/month Care Plan includes hosting support and up to 2 hours of content updates.</p></details>
       <details class="faq-item glass-panel"><summary>How many revisions are included?</summary><p>Each package includes 2 revision rounds.</p></details>
-      <details class="faq-item glass-panel"><summary>What is the founding offer?</summary><p>Our first 5 clients get Starter for $399 in exchange for an honest review and permission to show their website.</p></details>
     </div></div></section>
 
     <section id="testimonials" class="section testimonial-section section-soft">
       <div class="container">
-        <div class="section-heading review-heading reveal"><div><span class="eyebrow eyebrow-cyan">CLIENT TESTIMONIALS</span><h2>Real experiences.<br><em>Real results.</em></h2></div><p>Approved reviews from clients who have worked with Forge Digital Studio.</p></div>
-        <p id="review-state" class="review-state" role="status" aria-live="polite">Loading approved reviews…</p>
-        <div id="review-error" class="review-error" role="alert" hidden></div>
+        <div class="section-heading review-heading reveal"><div><span class="eyebrow eyebrow-cyan">CLIENT TESTIMONIALS</span><h2>Real experiences.<br><em>Real results.</em></h2></div><p>Feedback from clients who have worked with Forge Digital Studio.</p></div>
         <div id="review-grid" class="reviews-grid"></div>
-        <div id="review-empty" class="review-empty glass-panel" hidden><span class="gradient-icon" aria-hidden="true">✦</span><div><h3>No approved reviews yet</h3><p>If we’ve worked together, you can be one of the first to share your experience.</p></div></div>
-        <form id="review-form" class="review-form-panel glass-panel" novalidate>
-          <div class="review-form-heading"><span class="eyebrow eyebrow-cyan">YOUR EXPERIENCE MATTERS</span><h3>Leave a Review</h3><p>Your review will be checked before it appears publicly. Your email stays private.</p></div>
-          <div class="review-form-grid">
-            <label>Display name <span>*</span><input name="display_name" required minlength="2" maxlength="80" autocomplete="name" placeholder="How should we identify you?"></label>
-            <label>Email <span>*</span><input name="email" type="email" required maxlength="254" autocomplete="email" placeholder="you@example.com"><small>Private; never shown with your review.</small></label>
-            <label>Package or service <span>*</span><select name="package" required><option value="">Choose one</option><option>Starter</option><option>Business</option><option>Premium</option><option>Care Plan</option></select></label>
-            <label>Profile photo <small>(optional, JPG/PNG/WebP, max 3 MB)</small><input name="photo" type="file" accept="image/jpeg,image/png,image/webp"></label>
-            <label class="review-full-field">Why did you choose Forge Digital Studio? <span>*</span><textarea name="why_chosen" required minlength="10" maxlength="500" rows="3" placeholder="What mattered when you chose us?"></textarea></label>
-            <label class="review-full-field">Your review <span>*</span><textarea name="review_text" required minlength="20" maxlength="2000" rows="5" placeholder="Share your honest experience."></textarea></label>
-            <label>Rating <span>*</span><select name="rating" required><option value="">Choose a rating</option><option value="1">1 / 5</option><option value="1.5">1.5 / 5</option><option value="2">2 / 5</option><option value="2.5">2.5 / 5</option><option value="3">3 / 5</option><option value="3.5">3.5 / 5</option><option value="4">4 / 5</option><option value="4.5">4.5 / 5</option><option value="5">5 / 5</option></select></label>
-            <label>Project amount <small>(optional)</small><input name="amount" type="number" min="1" max="1000000" step="0.01" inputmode="decimal" placeholder="Amount"></label>
-            <label>Currency <small>(required if amount is entered)</small><select name="currency"><option value="">Choose currency</option><option value="USD">USD</option><option value="CAD">CAD</option><option value="GBP">GBP</option><option value="EUR">EUR</option></select></label>
-            <label class="review-checkbox"><input name="show_amount" type="checkbox"><span>Show my project amount publicly</span></label>
-            <label class="review-checkbox"><input name="claimed_discount" type="checkbox"><span>I received a founding client discount</span></label>
-            <label class="review-checkbox review-full-field"><input name="website_consent" type="checkbox"><span>If I received the founding client discount, I also give permission to show my website.</span></label>
-            <label class="review-checkbox review-full-field consent-checkbox"><input name="consent" type="checkbox" required><span>I consent to publishing this review with my chosen display name and photo (if provided). <b>*</b></span></label>
-            <div class="review-honeypot" aria-hidden="true"><label>Leave this field empty<input name="company_website" tabindex="-1" autocomplete="off"></label></div>
-          </div>
-          <button class="button button-full" type="submit">Submit for Review <span aria-hidden="true">→</span></button>
-          <p id="review-form-status" class="review-form-status" role="status" aria-live="polite"></p>
-        </form>
       </div>
     </section>
 
-    <section id="contact" class="contact-section section-dark"><div class="container contact-layout"><div class="contact-copy reveal"><span class="eyebrow"><span class="status-dot"></span> START WITH A PREVIEW</span><h2>Tell us a little.<br><em>See what's possible.</em></h2><p>Share a few details about your business. We'll follow up to learn what you need and create a free homepage preview.</p><div class="contact-detail"><span class="detail-icon">✉</span><div><small>EMAIL US</small><a data-contact-email href="mailto:ahmad@forge-digital.studio">ahmad@forge-digital.studio</a></div></div><div class="contact-hours">Remote studio · Working with local businesses across the US</div></div><form id="contact-form" class="contact-form glass-panel reveal" novalidate><div class="form-heading"><h3>Get your free homepage preview</h3><p>Tell us where to start. We'll be in touch soon.</p></div><div class="form-grid"><label>Your name <span>*</span><input name="name" autocomplete="name" required minlength="2" placeholder="Name"></label><label>Business name <span>*</span><input name="businessName" required minlength="2" placeholder="Your business"></label><label>Business type <span>*</span><select name="businessType" required><option value="">Choose one</option><option>Restaurant or cafe</option><option>Gym or fitness studio</option><option>Dental or health clinic</option><option>Home or local service</option><option>Other local business</option></select></label><label>Phone <span>*</span><input type="tel" name="phone" autocomplete="tel" required minlength="7" placeholder="(555) 555-0123"></label><label>Email <span>*</span><input type="email" name="email" autocomplete="email" required placeholder="you@example.com"></label><label>Current website <small>(optional)</small><input type="url" name="website" placeholder="https://"></label><label class="full-field">Anything else we should know? <small>(optional)</small><textarea name="message" rows="3" placeholder="What would you like your website to help with?"></textarea></label></div><p class="form-required">* Required fields</p><button class="button button-full" type="submit">Get Your Free Homepage Preview <span aria-hidden="true">→</span></button><div id="form-status" class="form-status" role="status" aria-live="polite"></div><p class="privacy-note">Your details are only used to respond to your request.</p></form></div></section>
+    <section id="contact" class="contact-section section-dark"><div class="container contact-layout"><div class="contact-copy reveal"><span class="eyebrow"><span class="status-dot"></span> START WITH A PREVIEW</span><h2>Tell us a little.<br><em>See what's possible.</em></h2><p>Share a few details about your business. We'll follow up to learn what you need and create a free homepage preview.</p><div class="contact-detail"><span class="detail-icon">✉</span><div><small>EMAIL US</small><a data-contact-email href="mailto:ahmad@forge-digital.studio">ahmad@forge-digital.studio</a></div></div><div class="contact-hours">Remote studio · Working with local businesses across the US</div></div><form id="contact-form" class="contact-form glass-panel reveal" method="POST" action="https://api.web3forms.com/submit" novalidate>
+      <input type="hidden" name="access_key" value="5ba5ede6-7f46-41b5-94d2-81efd9a000c7">
+      <input type="hidden" name="subject" value="New Website Lead — Forge Digital Studio">
+      <input type="hidden" name="from_name" value="Forge Digital Studio Website">
+      <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+      <div class="form-heading"><h3>Get your free homepage preview</h3><p>Tell us where to start. We'll be in touch soon.</p></div><div class="form-grid"><label>Your name <span>*</span><input name="name" autocomplete="name" required minlength="2" placeholder="Name"></label><label>Business name <span>*</span><input name="business" required minlength="2" placeholder="Your business"></label><label>Business type <span>*</span><select name="business_type" required><option value="">Choose one</option><option>Restaurant or cafe</option><option>Gym or fitness studio</option><option>Dental or health clinic</option><option>Home or local service</option><option>Other local business</option></select></label><label>Phone <span>*</span><input type="tel" name="phone" autocomplete="tel" required minlength="7" placeholder="(555) 555-0123"></label><label>Email <span>*</span><input type="email" name="email" autocomplete="email" required placeholder="you@example.com"></label><label>Current website <small>(optional)</small><input type="url" name="website" placeholder="https://"></label><label class="full-field">Anything else we should know? <small>(optional)</small><textarea name="message" rows="3" placeholder="What would you like your website to help with?"></textarea></label></div><p class="form-required">* Required fields</p><button class="button button-full" type="submit">Get Your Free Homepage Preview <span aria-hidden="true">→</span></button><div id="form-status" class="form-status" role="status" aria-live="polite"></div><p class="privacy-note">Your details are only used to respond to your request.</p></form></div></section>
   </main>
   <footer class="site-footer"><div class="container"><div class="footer-main"><a class="brand footer-brand" href="https://forge-digital.studio/"><span class="brand-mark" aria-hidden="true">FD</span><span class="brand-text">Forge Digital Studio</span></a><p>Fast, mobile-first websites for US restaurants and local businesses.</p><nav aria-label="Footer navigation"><a href="#demos">Demos</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#contact">Contact</a></nav><div class="footer-contact"><a data-contact-email href="mailto:ahmad@forge-digital.studio">ahmad@forge-digital.studio</a></div></div><div class="footer-bottom"><span>© <span id="current-year"></span> Forge Digital Studio</span><span>Remote studio · Serving local businesses across the US</span><a data-domain href="https://forge-digital.studio/">forge-digital.studio</a></div></div></footer>
 </body>

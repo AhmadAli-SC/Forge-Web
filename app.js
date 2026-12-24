@@ -30,6 +30,16 @@
   });
   document.querySelector("#current-year")?.replaceChildren(String(new Date().getFullYear()));
 
+  const seasonalBanner = document.querySelector("#seasonal-banner");
+  const seasonalConfig = config.seasonalBanner || {};
+  if (seasonalBanner && seasonalConfig.enabled === true) {
+    seasonalBanner.querySelector("#seasonal-banner-headline").textContent = seasonalConfig.headline || "";
+    seasonalBanner.querySelector(".seasonal-banner-copy p").textContent = seasonalConfig.text || "";
+    const quoteLink = seasonalBanner.querySelector("a");
+    quoteLink.textContent = seasonalConfig.buttonText || "";
+    seasonalBanner.hidden = false;
+  }
+
   const header = document.querySelector(".site-header");
   const updateHeader = () => header?.classList.toggle("is-scrolled", window.scrollY > 20);
   updateHeader();
@@ -103,31 +113,29 @@
   form?.addEventListener("submit", async (event) => {
     event.preventDefault();
     status.className = "form-status";
+    status.textContent = "";
     if (!form.reportValidity()) return;
-    const data = Object.fromEntries(new FormData(form).entries());
-    if (!config.formEndpoint || !config.formEndpoint.trim()) {
-      status.classList.add("is-error");
-      status.textContent = `The form isn't connected yet. Please email ${email}.`;
-      return;
-    }
     const submit = form.querySelector('[type="submit"]');
+    if (!submit) return;
     submit.disabled = true;
     submit.setAttribute("aria-busy", "true");
-    submit.textContent = "Sending your request…";
-    status.textContent = "Sending…";
+    submit.textContent = "Sending...";
+    status.textContent = "Sending...";
     try {
-      const response = await fetch(config.formEndpoint, {
+      const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
-        headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify(data)
+        headers: { Accept: "application/json" },
+        body: new FormData(form)
       });
-      if (!response.ok) throw new Error("Request failed");
+      const result = await response.json();
+      if (!response.ok || result.success !== true) throw new Error("Contact form request was rejected.");
       status.classList.add("is-success");
-      status.textContent = "Thanks — your request was sent. We'll be in touch soon.";
+      status.textContent = "Thanks! Your request has been sent to Ahmad at Forge Digital Studio. We'll follow up shortly.";
       form.reset();
     } catch (error) {
+      console.error("Contact form submission failed.", error);
       status.classList.add("is-error");
-      status.textContent = `We couldn't send your request. Please email ${email}.`;
+      status.textContent = "Sorry, your request could not be sent. Please email ahmad@forge-digital.studio directly.";
     } finally {
       submit.disabled = false;
       submit.removeAttribute("aria-busy");
