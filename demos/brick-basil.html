@@ -1,2 +1,244 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Forge Digital Studio concept demo: Brick & Basil Woodfired Pizza — a fictional Austin pizza restaurant concept demo."><title>Brick &amp; Basil Woodfired Pizza | Forge Digital Studio Concept Demo</title><link rel="stylesheet" href="../styles.css"><script defer src="../config.js"></script><script defer src="../demos.js"></script></head><body class="demo-page pizza-demo"><div class="demo-ribbon"><a href="https://forge-digital.studio/#demos">← Back to Forge Digital Studio</a>Concept demo by Forge Digital Studio</div><div class="demo-site"><header class="demo-header"><a class="demo-logo" href="#home">BRICK <span style="color:#B94422">&amp;</span> BASIL<small>WOODFIRED PIZZA · AUSTIN, TX</small></a><nav class="demo-nav"><a href="#menu">Menu</a><a href="#story">Our story</a><a class="demo-button" href="https://example.com/order-brick-basil" target="_blank" rel="noopener">Order online</a></nav></header><main><section id="home" class="demo-hero"><div class="demo-hero-copy"><span class="demo-kicker">AUSTIN, TEXAS · DOUGH MADE DAILY</span><h1>Good food.<br><em>Good company.</em></h1><p>Hand-stretched dough, bright ingredients and the kind of pizza that brings everyone to the table.</p><div class="demo-hero-actions"><a class="demo-button" href="#menu">See the menu</a><a class="demo-button demo-outline" href="https://example.com/order-brick-basil" target="_blank" rel="noopener">Order with Toast</a><a class="demo-button demo-outline" href="https://example.com/doordash-brick-basil" target="_blank" rel="noopener">DoorDash</a></div></div><div class="demo-visual" aria-hidden="true"></div></section><section id="menu" class="demo-section"><div class="demo-section-heading"><span class="demo-kicker">FRESH FROM THE OVEN</span><h2>A little something for everyone.</h2><p>Made with care, served hot. Choose a category to browse our sample menu.</p></div><nav aria-label="Menu categories"><a href="#pizza-menu">Woodfired pizzas</a> <a href="#small-plates">Small plates &amp; sweets</a></nav><div class="demo-columns"><div class="demo-panel" id="pizza-menu"><h3>Woodfired pizzas</h3><div class="pizza-menu-item"><span><strong>Margherita</strong><small>Tomato, mozzarella, basil, olive oil</small></span><b>$16</b></div><div class="pizza-menu-item"><span><strong>East Side Pepperoni</strong><small>House tomato, pepperoni, mozzarella</small></span><b>$18</b></div><div class="pizza-menu-item"><span><strong>Garden Party</strong><small>Seasonal vegetables, ricotta, herbs</small></span><b>$17</b></div></div><div class="demo-panel" id="small-plates"><h3>Small plates &amp; sweets</h3><div class="pizza-menu-item"><span><strong>Garlic knots</strong><small>Herb butter, parmesan</small></span><b>$8</b></div><div class="pizza-menu-item"><span><strong>Little gem salad</strong><small>Lemon dressing, crispy chickpeas</small></span><b>$11</b></div><div class="pizza-menu-item"><span><strong>Olive oil cake</strong><small>Citrus, whipped cream</small></span><b>$8</b></div></div></div></section><section id="story" class="demo-section" style="background:#F4EBDD"><div class="demo-columns"><div><span class="demo-kicker">A NEIGHBORHOOD TABLE</span><h2>Good pizza takes its time.</h2></div><p>Our fictional neighborhood kitchen makes dough fresh each morning and cooks every pie in a hot woodfired oven. Come by for a slice, stay for another.</p></div></section><section class="demo-section"><div class="demo-panel"><h3>Find your way here</h3><p>123 Sample Street, Austin, TX 78701 · Hours: Tue–Sun, 11am–9pm</p><a class="demo-button" href="https://maps.google.com/?q=123+Sample+Street+Austin+TX" target="_blank" rel="noopener">Get directions</a></div><div class="demo-panel"><h3>Inquire about an event</h3><form class="demo-form" data-demo-form><label>Your name<input name="name" required minlength="2" placeholder="Name"></label><label>Email<input name="email" type="email" required placeholder="you@example.com"></label><label>Message<textarea name="message" required minlength="5" rows="3" placeholder="Ask us a question"></textarea></label><button class="demo-button" type="submit">Send inquiry</button><div class="demo-form-status" role="status" aria-live="polite"></div></form></div></section></main><footer class="demo-footer"><span>Brick &amp; Basil · Fictional concept business · Austin, TX</span><a href="tel:+15555550101">Tap to call (555) 555-0101</a></footer></div><a class="demo-callbar" href="tel:+15555550101">☎ &nbsp; Tap to Call · (555) 555-0101</a></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Brick &amp; Basil Woodfired Pizza — an Austin restaurant website concept by Forge Digital Studio.">
+  <meta property="og:url" content="https://forge-digital.studio/demos/brick-basil.html">
+  <title>Brick &amp; Basil Woodfired Pizza | Forge Digital Studio Concept Demo</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="brick-basil.css">
+  <script defer src="../config.js"></script>
+  <script defer src="../demos.js"></script>
+  <script defer src="brick-basil.js"></script>
+</head>
+<body class="demo-page pizza-demo">
+  <div class="demo-ribbon">
+    <a href="https://forge-digital.studio/#demos">← Back to Forge Digital Studio</a>
+    <span>Concept demo by Forge Digital Studio</span>
+  </div>
+  <div class="demo-site">
+    <header class="demo-header">
+      <a class="demo-logo" href="#home" aria-label="Brick and Basil home">
+        <span>BRICK <b>&amp;</b> BASIL</span>
+        <small>WOODFIRED PIZZA · AUSTIN, TX</small>
+      </a>
+      <nav class="demo-nav" aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#story">Our story</a>
+        <a href="#visit">Visit</a>
+        <a class="demo-button" href="https://example.com/order-brick-basil" target="_blank" rel="noopener" data-demo-only>Order online</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="demo-hero pizza-hero">
+        <img class="demo-hero-image" src="public/images/hero-oven.webp" alt="A pizza baking inside a glowing wood-fired oven." fetchpriority="high">
+        <div class="demo-hero-shade" aria-hidden="true"></div>
+        <div class="demo-hero-copy pizza-hero-copy pizza-reveal">
+          <span class="demo-kicker">WOOD-FIRED PIZZA · AUSTIN, TEXAS</span>
+          <h1>Gather around<br>the <em>good stuff.</em></h1>
+          <p>Wood-fired pies, bright ingredients and a neighborhood table made for one more slice.</p>
+          <div class="demo-hero-actions">
+            <a class="demo-button" href="#menu">Explore the menu <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="pizza-hero-note"><span aria-hidden="true">✦</span> Dough made fresh each morning</div>
+        </div>
+        <a class="pizza-hero-scroll" href="#menu" aria-label="Scroll to the menu"><span aria-hidden="true">↓</span></a>
+      </section>
+
+      <section id="menu" class="demo-section pizza-menu-section">
+        <div class="pizza-section-heading pizza-reveal">
+          <div>
+            <span class="demo-kicker">FRESH FROM THE OVEN</span>
+            <h2>A good menu<br>starts with <em>good ingredients.</em></h2>
+          </div>
+          <p>Browse a sample menu for this concept. Menu items and prices are illustrative.</p>
+        </div>
+        <div class="pizza-menu-tabs" role="tablist" aria-label="Menu categories">
+          <button id="pizza-tab-pies" type="button" role="tab" aria-selected="true" aria-controls="pizza-panel-pies" data-menu-tab="pizza-panel-pies">Wood-fired pizzas</button>
+          <button id="pizza-tab-plates" type="button" role="tab" aria-selected="false" aria-controls="pizza-panel-plates" data-menu-tab="pizza-panel-plates" tabindex="-1">Small plates</button>
+          <button id="pizza-tab-sweets" type="button" role="tab" aria-selected="false" aria-controls="pizza-panel-sweets" data-menu-tab="pizza-panel-sweets" tabindex="-1">Something sweet</button>
+        </div>
+        <p id="pizza-demo-status" class="pizza-demo-status" role="status" aria-live="polite" aria-atomic="true"></p>
+
+        <div id="pizza-panel-pies" class="pizza-menu-panel" role="tabpanel" aria-labelledby="pizza-tab-pies">
+          <div class="pizza-menu-list">
+            <article class="pizza-menu-row">
+              <div><h3>Margherita</h3><p>Tomato, mozzarella, basil, olive oil</p></div>
+              <strong>$16</strong>
+              <button type="button" class="pizza-order-button" data-demo-only>Order <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="pizza-menu-row">
+              <div><h3>East Side Pepperoni</h3><p>House tomato, pepperoni, mozzarella</p></div>
+              <strong>$18</strong>
+              <button type="button" class="pizza-order-button" data-demo-only>Order <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="pizza-menu-row">
+              <div><h3>Garden Party</h3><p>Seasonal vegetables, ricotta, herbs</p></div>
+              <strong>$17</strong>
+              <button type="button" class="pizza-order-button" data-demo-only>Order <span aria-hidden="true">↗</span></button>
+            </article>
+          </div>
+          <figure class="pizza-menu-photo pizza-reveal">
+            <img src="public/images/pizza/mushroom-pizza.webp" alt="Several wood-fired pizzas, including a pie topped with mushrooms and greens." loading="lazy">
+            <figcaption>Wood-fired, straight to the table.</figcaption>
+          </figure>
+        </div>
+
+        <div id="pizza-panel-plates" class="pizza-menu-panel" role="tabpanel" aria-labelledby="pizza-tab-plates" hidden>
+          <figure class="pizza-menu-photo pizza-reveal">
+            <img src="public/images/caprese.webp" alt="A caprese plate with tomatoes, burrata, greens and edible flowers." loading="lazy">
+            <figcaption>A fresh plate for the middle of the table.</figcaption>
+          </figure>
+          <div class="pizza-menu-list">
+            <article class="pizza-menu-row">
+              <div><h3>Caprese plate</h3><p>Tomatoes, burrata, greens, olive oil</p></div>
+              <strong>$13</strong>
+              <button type="button" class="pizza-order-button" data-demo-only>Order <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="pizza-menu-row">
+              <div><h3>Garlic knots</h3><p>Herb butter, parmesan</p></div>
+              <strong>$8</strong>
+              <button type="button" class="pizza-order-button" data-demo-only>Order <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="pizza-menu-row">
+              <div><h3>Little gem salad</h3><p>Lemon dressing, crispy chickpeas</p></div>
+              <strong>$11</strong>
+              <button type="button" class="pizza-order-button" data-demo-only>Order <span aria-hidden="true">↗</span></button>
+            </article>
+          </div>
+        </div>
+
+        <div id="pizza-panel-sweets" class="pizza-menu-panel pizza-menu-panel-sweets" role="tabpanel" aria-labelledby="pizza-tab-sweets" hidden>
+          <div class="pizza-sweet-copy">
+            <span class="demo-kicker">SAVE A LITTLE ROOM</span>
+            <h3>Olive oil cake</h3>
+            <p>Citrus, whipped cream</p>
+            <strong>$8</strong>
+            <button type="button" class="pizza-order-button" data-demo-only>Order dessert <span aria-hidden="true">↗</span></button>
+          </div>
+          <img src="public/images/pizza-interior.webp" alt="A welcoming dining room set for a relaxed meal." loading="lazy">
+        </div>
+        <p class="pizza-menu-footnote">Have a question about an ingredient? <a href="#catering">Get in touch</a>.</p>
+      </section>
+
+      <section id="story" class="demo-section pizza-story-section">
+        <div class="pizza-story-image pizza-reveal">
+          <img src="public/images/restaurant-interior.webp" alt="A warmly lit restaurant dining room with brick walls and pendant lights." loading="lazy">
+        </div>
+        <div class="pizza-story-copy pizza-reveal">
+          <span class="demo-kicker">A NEIGHBORHOOD TABLE</span>
+          <h2>Good pizza.<br><em>Good company.</em></h2>
+          <p>Our fictional neighborhood kitchen makes dough fresh each morning and cooks every pie in a hot wood-fired oven. Come by for a slice, stay for another.</p>
+          <a class="pizza-text-link" href="#visit">Come see us <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section id="visit" class="demo-section pizza-visit-section">
+        <div class="pizza-section-heading pizza-reveal">
+          <div>
+            <span class="demo-kicker">YOUR TABLE IS WAITING</span>
+            <h2>Make a little<br><em>room for pizza.</em></h2>
+          </div>
+          <p>Come by for dinner, meet a friend for a slice, or ask about bringing Brick &amp; Basil to your next gathering.</p>
+        </div>
+        <div class="pizza-visit-grid">
+          <article class="pizza-info-card pizza-reveal">
+            <span class="pizza-info-icon" aria-hidden="true">⌖</span>
+            <span class="demo-kicker">FIND US</span>
+            <h3>In the neighborhood.</h3>
+            <address>123 Sample Street<br>Austin, TX 78701</address>
+            <a class="pizza-text-link" href="https://maps.google.com/?q=123+Sample+Street+Austin+TX" target="_blank" rel="noopener">Get directions <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="pizza-info-card pizza-hours-card pizza-reveal">
+            <span class="pizza-info-icon" aria-hidden="true">◷</span>
+            <span class="demo-kicker">KITCHEN HOURS</span>
+            <h3>Join us around the table.</h3>
+            <dl class="pizza-hours">
+              <div><dt>Tuesday–Sunday</dt><dd>11am–9pm</dd></div>
+            </dl>
+            <a class="pizza-text-link" href="tel:+15555550101">Call (555) 555-0101 <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="pizza-info-card pizza-catering-card pizza-reveal">
+            <span class="pizza-info-icon" aria-hidden="true">✦</span>
+            <span class="demo-kicker">SHARE THE GOOD STUFF</span>
+            <h3>Planning a get-together?</h3>
+            <p>Tell us a little about your event and we’ll follow up with sample catering options.</p>
+            <a class="pizza-text-link" href="#catering">Ask about catering <span aria-hidden="true">↓</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section id="catering" class="demo-section pizza-catering-section">
+        <div class="pizza-catering-photo">
+          <img src="public/images/pizza-interior.webp" alt="Tables set inside a bright neighborhood restaurant." loading="lazy">
+        </div>
+        <div class="pizza-catering-content pizza-reveal">
+          <span class="demo-kicker">BRING EVERYONE TO THE TABLE</span>
+          <h2>Let’s make it<br><em>a pizza party.</em></h2>
+          <p>Share a few event details and we’ll get back to you about the menu. This concept form never sends your information.</p>
+          <form class="pizza-catering-form" data-brick-demo-form>
+            <label>Your name<input name="name" autocomplete="name" required minlength="2" placeholder="Name"></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+            <label>Event date<input name="date" type="date" required></label>
+            <label>What are you planning?<textarea name="message" rows="3" required minlength="5" placeholder="Tell us about your gathering"></textarea></label>
+            <button class="demo-button" type="submit">Ask about catering <span aria-hidden="true">→</span></button>
+            <p class="pizza-form-status" role="status" aria-live="polite" aria-atomic="true"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="demo-section pizza-faq-section">
+        <div class="pizza-section-heading pizza-reveal">
+          <div><span class="demo-kicker">A FEW QUICK ANSWERS</span><h2>Good to <em>know.</em></h2></div>
+        </div>
+        <div class="pizza-faq-list">
+          <details class="pizza-faq-item pizza-reveal">
+            <summary>Can I order online?</summary>
+            <p>Use an order button to preview the flow. This concept demo does not place or send orders.</p>
+          </details>
+          <details class="pizza-faq-item pizza-reveal">
+            <summary>Can I ask about catering?</summary>
+            <p>Yes. Send the sample inquiry above and we’ll follow up with illustrative catering options.</p>
+          </details>
+          <details class="pizza-faq-item pizza-reveal">
+            <summary>Where can I find you?</summary>
+            <p>Brick &amp; Basil is a fictional Austin concept. The sample address is 123 Sample Street, Austin, TX 78701.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="pizza-closing-cta">
+        <img src="public/images/pizza/pepperoni.webp" alt="" loading="lazy">
+        <div class="pizza-closing-shade" aria-hidden="true"></div>
+        <div class="pizza-closing-copy pizza-reveal">
+          <span class="demo-kicker">GOOD FOOD, GOOD COMPANY</span>
+          <h2>There’s always<br><em>room at the table.</em></h2>
+          <button class="demo-button" type="button" data-demo-only>Order online <span aria-hidden="true">↗</span></button>
+        </div>
+      </section>
+
+      <section class="pizza-website-cta">
+        <div>
+          <span class="demo-kicker">YOUR BUSINESS, YOUR NEXT CHAPTER</span>
+          <h2>Want a website like this for your business?</h2>
+        </div>
+        <a class="demo-button" href="https://forge-digital.studio/#contact">Let’s build yours <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="demo-footer pizza-footer">
+      <a class="pizza-footer-brand" href="#home">BRICK <b>&amp;</b> BASIL<small>WOODFIRED PIZZA · AUSTIN, TX</small></a>
+      <span>Fictional concept business · Austin, TX</span>
+      <a href="tel:+15555550101">Call (555) 555-0101</a>
+    </footer>
+  </div>
+
+  <div id="pizza-action-status" class="pizza-action-status" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+  <nav class="demo-callbar pizza-mobile-bar" aria-label="Quick actions">
+    <a href="tel:+15555550101"><span aria-hidden="true">☎</span> Call</a>
+    <button type="button" data-demo-only>Order online</button>
+  </nav>
+</body>
+</html>
