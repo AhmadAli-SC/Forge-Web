@@ -1,0 +1,908 @@
+.brightsmile-demo {
+  --demo-bg: #F4FAF9;
+  --demo-ink: #153B4A;
+  --demo-accent: #1B898B;
+  --bright-ink: #153B4A;
+  --bright-teal: #1B898B;
+  --bright-foam: #F4FAF9;
+  --bright-pale: #E5F3F0;
+  --bright-coral: #DF8969;
+  background: var(--bright-foam);
+  color: var(--bright-ink);
+  font-family: var(--sans);
+  overflow-x: clip;
+}
+
+.brightsmile-demo .demo-site {
+  max-width: 1280px;
+  padding: 0 34px;
+}
+
+.brightsmile-header {
+  position: sticky;
+  top: 34px;
+  z-index: 15;
+  min-height: 78px;
+  margin: 0 -34px;
+  padding: 0 34px;
+  border: 0;
+  background: #F4FAF9F2;
+  color: var(--bright-ink);
+  box-shadow: 0 7px 22px #153B4A0C;
+  backdrop-filter: blur(12px);
+}
+
+.brightsmile-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--bright-ink);
+  font: 800 17px/1 var(--display);
+  letter-spacing: -.05em;
+}
+
+.brightsmile-logo-mark {
+  display: grid;
+  width: 39px;
+  height: 39px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--bright-teal);
+  color: white;
+  font: 800 18px var(--display);
+}
+
+.brightsmile-logo small {
+  display: block;
+  margin-top: 6px;
+  color: #638089;
+  font: 700 7px var(--sans);
+  letter-spacing: .14em;
+}
+
+.brightsmile-nav {
+  gap: 24px;
+  font-size: 10px;
+}
+
+.brightsmile-nav a:not(.brightsmile-button) {
+  color: #466570;
+}
+
+.brightsmile-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--bright-teal);
+  color: white;
+  cursor: pointer;
+  font: 800 10px var(--sans);
+  text-decoration: none;
+  transition: background-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+
+.brightsmile-button:hover {
+  transform: translateY(-2px);
+  background: #146E73;
+  box-shadow: 0 8px 18px #1B898B24;
+}
+
+.brightsmile-nav-action {
+  min-height: 41px;
+  padding: 0 14px;
+}
+
+.brightsmile-hero {
+  display: grid;
+  grid-template-columns: .94fr 1.06fr;
+  align-items: center;
+  gap: clamp(24px, 5vw, 65px);
+  min-height: 570px;
+  padding: 49px 0 67px;
+}
+
+.brightsmile-hero-copy {
+  max-width: 510px;
+  padding-left: 12px;
+}
+
+.brightsmile-eyebrow {
+  color: var(--bright-teal);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .16em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.brightsmile-hero h1 {
+  margin: 18px 0;
+  color: var(--bright-ink);
+  font: 800 clamp(42px, 5.2vw, 68px)/1.01 var(--display);
+  letter-spacing: -.075em;
+}
+
+.brightsmile-hero h1 em {
+  color: var(--bright-teal);
+  font-style: normal;
+}
+
+.brightsmile-hero-copy > p {
+  max-width: 440px;
+  margin: 0;
+  color: #5D7780;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.brightsmile-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.brightsmile-call-link {
+  color: var(--bright-ink);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.brightsmile-sample {
+  display: block;
+  margin-top: 17px;
+  color: #85999D;
+  font-size: 9px;
+}
+
+.brightsmile-hero-photo,
+.brightsmile-dentist-photo,
+.brightsmile-gallery-grid figure {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  background: #DCEBE8;
+}
+
+.brightsmile-hero-photo {
+  min-height: 460px;
+  border-radius: 44% 44% 5px 5px;
+  box-shadow: 16px 16px 0 #1B898B12;
+}
+
+.brightsmile-hero-photo img,
+.brightsmile-dentist-photo img,
+.brightsmile-gallery-grid img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s cubic-bezier(.2,.7,.2,1);
+}
+
+.brightsmile-hero-photo img {
+  position: absolute;
+  inset: 0;
+  object-position: center center;
+}
+
+.brightsmile-hero-photo:hover img,
+.brightsmile-dentist-photo:hover img,
+.brightsmile-gallery-grid figure:hover img {
+  transform: scale(1.055);
+}
+
+.brightsmile-hero-photo figcaption,
+.brightsmile-dentist-photo figcaption {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  padding: 10px 12px;
+  background: #F4FAF9F0;
+  color: var(--bright-ink);
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.brightsmile-section {
+  padding: 78px clamp(18px, 5.4vw, 66px);
+  scroll-margin-top: 130px;
+}
+
+.brightsmile-section-heading {
+  max-width: 650px;
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.brightsmile-section-heading h2,
+.brightsmile-dentist-copy h2,
+.brightsmile-insurance-copy h2,
+.brightsmile-appointment-info h2 {
+  margin: 11px 0 9px;
+  color: var(--bright-ink);
+  font: 800 clamp(31px, 4vw, 47px)/1.08 var(--display);
+  letter-spacing: -.065em;
+}
+
+.brightsmile-section-heading p {
+  margin: 0;
+  color: #68818A;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.brightsmile-care {
+  background: white;
+}
+
+.brightsmile-service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.brightsmile-service-card {
+  display: flex;
+  min-height: 255px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px 22px;
+  border: 1px solid #DCEAE8;
+  border-radius: 5px;
+  background: #F9FCFB;
+  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+
+.brightsmile-service-card:hover {
+  transform: translateY(-4px);
+  border-color: #9DCBC7;
+  box-shadow: 0 12px 25px #153B4A0B;
+}
+
+.brightsmile-service-feature {
+  border-color: #B7DCD7;
+  background: #EFF8F6;
+}
+
+.brightsmile-service-index {
+  color: var(--bright-teal);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .15em;
+}
+
+.brightsmile-service-card h3 {
+  margin: 17px 0 12px;
+  color: var(--bright-ink);
+  font: 800 17px var(--display);
+  letter-spacing: -.04em;
+}
+
+.brightsmile-service-card ul {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding: 0;
+  color: #627D84;
+  font-size: 10px;
+  list-style: none;
+}
+
+.brightsmile-service-card li::before {
+  margin-right: 8px;
+  color: var(--bright-teal);
+  content: "•";
+}
+
+.brightsmile-service-card a,
+.brightsmile-text-link {
+  display: inline-flex;
+  gap: 9px;
+  margin-top: auto;
+  color: var(--bright-teal);
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.brightsmile-disclaimer {
+  max-width: 1000px;
+  margin: 18px auto 0;
+  color: #81949A;
+  font-size: 8px;
+}
+
+.brightsmile-dentist {
+  display: grid;
+  grid-template-columns: 1.03fr .97fr;
+  align-items: center;
+  gap: clamp(28px, 6vw, 76px);
+}
+
+.brightsmile-dentist-photo {
+  min-height: 390px;
+  border-radius: 5px 35% 5px 5px;
+}
+
+.brightsmile-dentist-photo img {
+  position: absolute;
+  inset: 0;
+}
+
+.brightsmile-dentist-copy h2 {
+  margin-top: 15px;
+}
+
+.brightsmile-dentist-copy > p {
+  max-width: 430px;
+  margin: 12px 0;
+  color: #5D7780;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.brightsmile-dentist-copy .brightsmile-dentist-note {
+  margin-top: 16px;
+  color: #809297;
+  font-size: 9px;
+}
+
+.brightsmile-dentist-copy .brightsmile-text-link {
+  margin-top: 8px;
+}
+
+.brightsmile-insurance {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 35px;
+  background: #DFF0ED;
+}
+
+.brightsmile-insurance-copy h2 {
+  margin-top: 15px;
+}
+
+.brightsmile-insurance-copy > p {
+  max-width: 510px;
+  margin: 0 0 21px;
+  color: #4F6F76;
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.brightsmile-button-light {
+  background: var(--bright-ink);
+}
+
+.brightsmile-button-light:hover {
+  background: #0D2C38;
+}
+
+.brightsmile-insurance-card {
+  padding: 27px;
+  border: 1px solid #B9D7D3;
+  border-radius: 5px;
+  background: #F8FCFB;
+}
+
+.brightsmile-insurance-icon {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border-radius: 50%;
+  background: #D7ECE8;
+  color: var(--bright-teal);
+  font: 800 15px var(--display);
+}
+
+.brightsmile-insurance-card h3 {
+  margin: 15px 0 8px;
+  color: var(--bright-ink);
+  font: 800 17px var(--display);
+}
+
+.brightsmile-insurance-card p {
+  margin: 0 0 15px;
+  color: #5D7780;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.brightsmile-insurance-card small {
+  color: #829398;
+  font-size: 8px;
+}
+
+.brightsmile-appointment {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(25px, 6vw, 75px);
+}
+
+.brightsmile-appointment-info h2 {
+  margin-top: 15px;
+}
+
+.brightsmile-appointment-info > p {
+  max-width: 420px;
+  margin: 0;
+  color: #5D7780;
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.brightsmile-address {
+  margin-top: 27px;
+  padding-top: 20px;
+  border-top: 1px solid #D9E7E4;
+}
+
+.brightsmile-info-label {
+  color: var(--bright-teal);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .15em;
+}
+
+.brightsmile-address address {
+  margin: 10px 0;
+  color: var(--bright-ink);
+  font-size: 11px;
+  font-style: normal;
+  line-height: 1.7;
+}
+
+.brightsmile-hours {
+  max-width: 430px;
+  margin-top: 24px;
+}
+
+.brightsmile-hours h3 {
+  margin: 0 0 8px;
+  color: var(--bright-ink);
+  font: 800 12px var(--display);
+}
+
+.brightsmile-hours ul {
+  margin: 0 0 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.brightsmile-hours li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 0;
+  border-bottom: 1px dashed #D9E7E4;
+  color: #668087;
+  font-size: 9px;
+}
+
+.brightsmile-hours li b {
+  color: var(--bright-ink);
+}
+
+.brightsmile-hours > span {
+  color: #829398;
+  font-size: 8px;
+}
+
+.brightsmile-form-card {
+  padding: clamp(22px, 4vw, 36px);
+  border: 1px solid #D9E7E4;
+  border-radius: 5px;
+  background: white;
+  box-shadow: 0 15px 40px #153B4A0A;
+}
+
+.brightsmile-form-card h3 {
+  margin: 12px 0 20px;
+  color: var(--bright-ink);
+  font: 800 22px var(--display);
+}
+
+.brightsmile-form {
+  display: grid;
+  gap: 12px;
+}
+
+.brightsmile-form label {
+  color: #4F6D75;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.brightsmile-form input,
+.brightsmile-form select {
+  display: block;
+  width: 100%;
+  min-height: 42px;
+  margin-top: 5px;
+  padding: 10px;
+  border: 1px solid #D4E2E0;
+  border-radius: 4px;
+  background: #FBFDFC;
+  color: var(--bright-ink);
+  font: 11px var(--sans);
+}
+
+.brightsmile-form input:focus,
+.brightsmile-form select:focus {
+  outline: 2px solid #1B898B30;
+  border-color: var(--bright-teal);
+}
+
+.brightsmile-form .brightsmile-button {
+  justify-self: start;
+  margin-top: 3px;
+}
+
+.brightsmile-form .demo-form-status {
+  min-height: 15px;
+  color: #286E5A;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.brightsmile-demo-note {
+  margin: 10px 0 0;
+  color: #829398;
+  font-size: 8px;
+}
+
+.brightsmile-gallery {
+  background: white;
+}
+
+.brightsmile-gallery-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr .9fr;
+  gap: 13px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.brightsmile-gallery-grid figure {
+  min-height: 245px;
+  border-radius: 4px;
+}
+
+.brightsmile-gallery-grid img {
+  position: absolute;
+  inset: 0;
+}
+
+.brightsmile-gallery-grid figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 26px 13px 13px;
+  background: linear-gradient(transparent, #153B4AD9);
+  color: white;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.brightsmile-faq {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.brightsmile-faq-list {
+  display: grid;
+  gap: 9px;
+}
+
+.brightsmile-faq-list details {
+  padding: 17px 18px;
+  border: 1px solid #DCE8E6;
+  border-radius: 4px;
+  background: white;
+}
+
+.brightsmile-faq-list summary {
+  color: var(--bright-ink);
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.brightsmile-faq-list p {
+  margin: 11px 0 0;
+  color: #668087;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.brightsmile-closing {
+  display: grid;
+  justify-items: center;
+  padding: 64px 22px;
+  background: var(--bright-ink);
+  text-align: center;
+}
+
+.brightsmile-closing .brightsmile-eyebrow {
+  color: #9FE0D7;
+}
+
+.brightsmile-closing h2 {
+  max-width: 620px;
+  margin: 13px 0 23px;
+  color: white;
+  font: 800 clamp(32px, 4.5vw, 51px)/1.1 var(--display);
+  letter-spacing: -.06em;
+}
+
+.brightsmile-business-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 42px clamp(18px, 5.4vw, 66px);
+  background: #E5F3F0;
+}
+
+.brightsmile-business-cta h2 {
+  max-width: 570px;
+  margin: 10px 0 0;
+  color: var(--bright-ink);
+  font: 800 clamp(24px, 3vw, 33px)/1.1 var(--display);
+  letter-spacing: -.06em;
+}
+
+.brightsmile-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 13px;
+  flex-wrap: wrap;
+  padding: 23px clamp(18px, 5.4vw, 66px);
+  background: #102F3A;
+  color: #D5E4E2;
+  font-size: 9px;
+}
+
+.brightsmile-footer a {
+  color: #A2E3D8;
+  font-weight: 800;
+}
+
+.brightsmile-mobile-bar {
+  display: none;
+}
+
+.brightsmile-enhanced [data-reveal] {
+  opacity: 0;
+  transform: translateY(15px);
+  transition: opacity .55s ease, transform .55s ease;
+}
+
+.brightsmile-enhanced [data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (max-width: 850px) {
+  .brightsmile-demo .demo-site {
+    padding: 0 22px;
+  }
+
+  .brightsmile-header {
+    margin: 0 -22px;
+    padding: 0 22px;
+  }
+
+  .brightsmile-hero {
+    grid-template-columns: .95fr 1.05fr;
+    gap: 22px;
+    min-height: 500px;
+  }
+
+  .brightsmile-hero-copy {
+    padding-left: 0;
+  }
+
+  .brightsmile-hero-photo {
+    min-height: 390px;
+  }
+
+  .brightsmile-dentist {
+    gap: 25px;
+  }
+
+  .brightsmile-gallery-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .brightsmile-gallery-grid figure:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .brightsmile-demo .demo-site {
+    padding: 0 17px;
+  }
+
+  .brightsmile-header {
+    top: 34px;
+    min-height: 65px;
+    margin: 0 -17px;
+    padding: 0 15px;
+  }
+
+  .brightsmile-logo {
+    gap: 8px;
+    font-size: 14px;
+  }
+
+  .brightsmile-logo-mark {
+    width: 34px;
+    height: 34px;
+    font-size: 15px;
+  }
+
+  .brightsmile-logo small {
+    font-size: 6px;
+    letter-spacing: .1em;
+  }
+
+  .brightsmile-nav {
+    gap: 0;
+  }
+
+  .brightsmile-nav a:not(.brightsmile-nav-action) {
+    display: none;
+  }
+
+  .brightsmile-nav-action {
+    min-height: 37px;
+    padding: 0 10px;
+    font-size: 8px;
+  }
+
+  .brightsmile-hero {
+    grid-template-columns: 1fr;
+    gap: 27px;
+    min-height: 0;
+    padding: 40px 0 48px;
+  }
+
+  .brightsmile-hero h1 {
+    max-width: 450px;
+    font-size: clamp(42px, 12.5vw, 58px);
+  }
+
+  .brightsmile-hero-copy > p {
+    font-size: 12px;
+  }
+
+  .brightsmile-hero-photo {
+    min-height: 350px;
+    border-radius: 44% 44% 4px 4px;
+    box-shadow: 10px 10px 0 #1B898B12;
+  }
+
+  .brightsmile-section {
+    padding: 55px 17px;
+  }
+
+  .brightsmile-section-heading {
+    margin-bottom: 25px;
+  }
+
+  .brightsmile-section-heading h2,
+  .brightsmile-dentist-copy h2,
+  .brightsmile-insurance-copy h2,
+  .brightsmile-appointment-info h2 {
+    font-size: 34px;
+  }
+
+  .brightsmile-service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brightsmile-service-card {
+    min-height: 220px;
+  }
+
+  .brightsmile-dentist,
+  .brightsmile-insurance,
+  .brightsmile-appointment {
+    grid-template-columns: 1fr;
+    gap: 27px;
+  }
+
+  .brightsmile-dentist-photo {
+    min-height: 270px;
+  }
+
+  .brightsmile-insurance-card {
+    padding: 22px;
+  }
+
+  .brightsmile-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brightsmile-gallery-grid figure:first-child {
+    grid-column: auto;
+  }
+
+  .brightsmile-gallery-grid figure {
+    min-height: 245px;
+  }
+
+  .brightsmile-business-cta {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 36px 19px;
+  }
+
+  .brightsmile-business-cta h2 {
+    font-size: 28px;
+  }
+
+  .brightsmile-footer {
+    padding: 22px 18px 90px;
+  }
+
+  .brightsmile-mobile-bar {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 30;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 9px;
+    padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+    background: #102F3A;
+    box-shadow: 0 -8px 24px #102F3A26;
+  }
+
+  .brightsmile-mobile-bar a {
+    display: grid;
+    min-height: 43px;
+    place-items: center;
+    border-radius: 4px;
+    background: #81D1C5;
+    color: #143C48;
+    font-size: 9px;
+    font-weight: 800;
+  }
+
+  .brightsmile-mobile-bar a:first-child {
+    border: 1px solid #81D1C5;
+    background: transparent;
+    color: white;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brightsmile-demo *,
+  .brightsmile-demo *::before,
+  .brightsmile-demo *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+
+  .brightsmile-enhanced [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}
