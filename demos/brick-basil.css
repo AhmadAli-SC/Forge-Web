@@ -250,7 +250,7 @@
   .pizza-demo .pizza-hero { min-height: 630px; padding: 75px 24px; }
   .pizza-demo .demo-hero-image { object-position: 58% center; }
   .pizza-demo .demo-hero-shade { background: linear-gradient(90deg,rgba(31,17,11,.82),rgba(31,17,11,.36)),linear-gradient(0deg,rgba(31,17,11,.34),transparent 55%); }
-  .pizza-demo .demo-hero h1 { font-size: clamp(54px,12vw,76px); }
+  .pizza-demo .demo-hero h1 { font-size: clamp(42px,8.3vw,60px); }
   .pizza-demo .demo-hero p { max-width: 390px; font-size: 14px; }
   .pizza-demo .pizza-hero-scroll { display: none; }
   .pizza-demo .demo-section { width: min(100% - 36px,560px); padding: 75px 0; }
@@ -310,6 +310,7 @@
   .pizza-demo .demo-header { padding-inline: 14px; }
   .pizza-demo .demo-logo { font-size: 14px; }
   .pizza-demo .demo-nav .demo-button { padding-inline: 10px; font-size: 9px; }
+  .pizza-demo .demo-hero h1 { font-size: 42px; }
   .pizza-demo .pizza-catering-form { grid-template-columns: 1fr; }
   .pizza-demo .pizza-catering-form label:nth-of-type(4),.pizza-demo .pizza-catering-form button,.pizza-demo .pizza-form-status { grid-column: auto; }
   .pizza-demo .pizza-catering-form button { width: 100%; }
