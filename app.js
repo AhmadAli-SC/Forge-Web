@@ -7,7 +7,7 @@
     el.replaceChildren(document.createTextNode(config.brandName || "Forge Digital Studio"));
   });
   document.querySelectorAll(".footer-main > p").forEach((el) => {
-    el.textContent = config.tagline || "Fast, mobile-first websites for US restaurants and local businesses";
+    el.textContent = config.tagline || "Fast, mobile-first websites for Pakistan's local businesses";
   });
   if (config.logoPath && !config.logoPath.includes("[")) {
     document.querySelectorAll(".brand-mark").forEach((el) => {

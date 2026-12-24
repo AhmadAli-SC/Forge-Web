@@ -290,7 +290,7 @@ html { scroll-padding-top: 100px; }
 
 .dark-site .pricing-section { padding: 96px 0; background: #101012; }
 .dark-site .pricing-heading { margin-bottom: 28px; }
-.dark-site .pricing-cards { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); align-items: stretch; gap: 18px; }
+.dark-site .pricing-cards { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: stretch; gap: 18px; }
 .dark-site .price-card { display: flex; flex-direction: column; padding: 25px 22px; border-color: var(--fd-border); background: var(--fd-card); color: var(--fd-text); box-shadow: none; }
 .dark-site .business-plan { border-color: rgba(37,99,235,.42); box-shadow: 0 0 32px rgba(37,99,235,.10); }
 .dark-site .seasonal-banner { position: relative; display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: 16px; overflow: hidden; margin: 0 0 22px; padding: 20px 22px; border-color: rgba(34,211,238,.28); background: radial-gradient(circle at 12% 0%,rgba(34,211,238,.11),transparent 35%),linear-gradient(110deg,rgba(37,99,235,.12),rgba(147,51,234,.14)); }

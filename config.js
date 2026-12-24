@@ -1,7 +1,7 @@
 // Edit these values to update your agency details across the site.
 window.FORGE_DIGITAL_CONFIG = {
   brandName: "Forge Digital Studio",
-  tagline: "Fast, mobile-first websites for US restaurants and local businesses",
+  tagline: "Fast, mobile-first websites for Pakistan's local businesses",
   phone: "",
   email: "ahmad@forge-digital.studio",
   domain: "forge-digital.studio",
